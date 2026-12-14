@@ -1,2 +1,2 @@
 # grip
-A A civilization simulator
+A civilization simulator

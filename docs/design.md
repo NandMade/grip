@@ -88,7 +88,10 @@ Your officially adopted form of government, plus the distribution of memes acros
 - At temperate latitudes, a polity has to produce a surplus of non-perishable or preserved foods to make it to the next harvest.
 - There is a whole **food preservation** meme subtree and a whole **agriculture** meme subtree.
 - Soils can become depleted. Various agricultural memes unlock soil remediation techniques and sustainable horticulture methods.
-- People begin to die of malnutrition long before a settlement runs out of food.
+- **Starvation (kept simple):** people start to starve when a settlement's food runs out. (Rationing and gradual malnutrition are deliberately not modeled.)
+- How people respond to starvation depends on its cause:
+  - **Siege:** people can't escape, and unrest wouldn't change anything.
+  - **Mismanagement or crop failure:** people start to migrate and may agitate.
 - Trade routes and supply routes can compensate for crop failure, provided the food being transported is stable enough to survive the journey.
 
 ### Player actions
@@ -195,5 +198,5 @@ These are gaps in the current description, listed so they can be decided later. 
 - **Weather:** How is weather modeled (per region, per season, random events, climate trends)? How directly does it drive crop failure?
 - **Latitude:** How do seasons and growing periods differ outside temperate latitudes (tropical, arid, polar)?
 - **Storage:** Do preserved foods still decay slowly, and do they need storage buildings or other infrastructure?
-- **Malnutrition:** At what level of food shortage do malnutrition deaths begin, and does food shortage also cause effects other than deaths (migration, unrest, dissatisfaction)?
+- **Starvation rate:** Once food runs out, how quickly do people die, and where do migrants go?
 - **Soil depletion:** How fast does soil deplete, and is depletion visible to the player?

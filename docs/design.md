@@ -89,6 +89,7 @@ Your officially adopted form of government, plus the distribution of memes acros
 - There is a whole **food preservation** meme subtree and a whole **agriculture** meme subtree.
 - Soils can become depleted. Various agricultural memes unlock soil remediation techniques and sustainable horticulture methods.
 - **Starvation (kept simple):** people start to starve when a settlement's food runs out. (Rationing and gradual malnutrition are deliberately not modeled.)
+- People die rapidly after food runs out. If the game is turn-based, pretty much everyone should be dead after two months (two game turns).
 - How people respond to starvation depends on its cause:
   - **Siege:** people can't escape, and unrest wouldn't change anything.
   - **Mismanagement or crop failure:** people start to migrate and may agitate.
@@ -156,6 +157,10 @@ Most of these actions come in different flavors depending on government policies
 
 These are gaps in the current description, listed so they can be decided later. None of them are decisions.
 
+### General
+
+- **Time model:** Is the game real-time or turn-based? (Undecided. If turn-based, one turn is one month.)
+
 ### Meme Tree
 
 - **Spread:** How do memes travel between settlements (trade, migration, proximity, conquest, something else)? How fast, and can a player speed it up, slow it down, or block it?
@@ -198,5 +203,5 @@ These are gaps in the current description, listed so they can be decided later. 
 - **Weather:** How is weather modeled (per region, per season, random events, climate trends)? How directly does it drive crop failure?
 - **Latitude:** How do seasons and growing periods differ outside temperate latitudes (tropical, arid, polar)?
 - **Storage:** Do preserved foods still decay slowly, and do they need storage buildings or other infrastructure?
-- **Starvation rate:** Once food runs out, how quickly do people die, and where do migrants go?
+- **Migration:** Where do migrants fleeing starvation go?
 - **Soil depletion:** How fast does soil deplete, and is depletion visible to the player?

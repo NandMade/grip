@@ -128,7 +128,7 @@ Most of these actions come in different flavors depending on government policies
 - **Disband:** increases satisfaction for warbands and levies; decreases satisfaction for professional armies.
 - **Toggle raiding/foraging posture:** when on, the army collects resources but is more vulnerable when defending. When off, there is no defense penalty.
 - **Train:** increases veterancy over time, up to a point, but the army is more vulnerable defensively while training. Training can never replace real combat experience.
-- **Bombard/sap:** bombarding requires siege engines, which require various levels of *siege engine* memes to construct. Sapping requires progress along the sapping direction of the *military engineering* branch.
+- **Bombard/sap:** bombarding requires siege engines, which require memes further along the siege engines direction of the *military engineering* branch to construct. Sapping requires progress along the sapping direction of the *military engineering* branch.
 - **Besiege:** cut off all routes to and from the settlement. Causes attrition on both sides unless the besieging army is well supplied.
 - **Create detachment:** break off a chunk of an army into a smaller army.
 - **Absorb detachment:** the opposite of creating a detachment.

@@ -82,6 +82,14 @@ Your officially adopted form of government, plus the distribution of memes acros
 - Government routes can be one-way, to subsidize the growth of a settlement.
 - Some resources are perishable.
 
+### Seasons, weather, agriculture and food preservation
+
+- Not all crops are produced in every season, and not every crop will succeed (crop failure).
+- At temperate latitudes, a polity has to produce a surplus of non-perishable or preserved foods to make it to the next harvest.
+- There is a whole **food preservation** meme subtree and a whole **agriculture** meme subtree.
+- Soils can become depleted. Various agricultural memes unlock soil remediation techniques and sustainable horticulture methods.
+- Trade routes and supply routes can compensate for crop failure, provided the food being transported is stable enough to survive the journey.
+
 ### Player actions
 
 Most of these actions come in different flavors depending on government policies and memes.
@@ -180,3 +188,11 @@ These are gaps in the current description, listed so they can be decided later. 
 - **Orders and compliance:** Can armies refuse or partially carry out orders, as settlements can under Government (Grip)?
 - **Attract talent:** What counts as "open borders", and is it a diplomatic agreement or a policy?
 - **Force vs. volunteers:** How does the game pick between taxed, forced and volunteer labor? Is it a per-project choice?
+
+### Seasons, weather, agriculture and food preservation
+
+- **Weather:** How is weather modeled (per region, per season, random events, climate trends)? How directly does it drive crop failure?
+- **Latitude:** How do seasons and growing periods differ outside temperate latitudes (tropical, arid, polar)?
+- **Storage:** Do preserved foods still decay slowly, and do they need storage buildings or other infrastructure?
+- **Famine:** What happens when a settlement runs out of food (starvation, migration, unrest, dissatisfaction)?
+- **Soil depletion:** How fast does soil deplete, and is depletion visible to the player?

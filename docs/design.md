@@ -104,7 +104,7 @@ Most of these actions come in different flavors depending on government policies
 #### Raising forces
 
 - **Raise warbands:** requires the *tribalism* meme (the root meme, automatically present in every starting settlement). Warbands are completely unpaid and automatically dissolve if loot is not forthcoming.
-- **Raise levies:** requires the *feudalism* meme in that settlement. Feudalism is an alternative to warbands: once it takes hold, levies must be raised instead of warbands. Levies don't depend on successful looting, but can only be in the field unpaid for six months (a simplification), beyond which they have to be paid.
+- **Raise levies:** requires the *feudalism* meme in that settlement. Feudalism is an alternative to warbands: once it takes hold, levies must be raised instead of warbands. Levies don't depend on successful looting, but can only be in the field unpaid for six months (a simplification), beyond which they have to be paid. Unpaid levies past that point automatically disband.
 - **Raise professional armies:** requires the *professional armies* meme in that settlement.
 
 #### Resources and economy
@@ -177,7 +177,6 @@ These are gaps in the current description, listed so they can be decided later. 
 ### Player actions
 
 - **Promote/discourage memes:** What does promoting or discouraging a meme cost, and does it work through a mechanism (e.g. officials, temples, schools)?
-- **Unpaid levies:** What happens if levies aren't paid after their six months in the field?
 - **Orders and compliance:** Can armies refuse or partially carry out orders, as settlements can under Government (Grip)?
 - **Attract talent:** What counts as "open borders", and is it a diplomatic agreement or a policy?
 - **Force vs. volunteers:** How does the game pick between taxed, forced and volunteer labor? Is it a per-project choice?

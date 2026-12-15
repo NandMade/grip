@@ -33,6 +33,12 @@ The speed with which memes arise depends in part on how much leisure time the po
 
 **Root meme:** *Tribalism* is the root meme and is automatically present in every starting settlement.
 
+#### Meme branches
+
+Broad topics form **branches** of the radial tree. Moving further away from the central node gives more sophisticated options, and a branch can split in different directions.
+
+> Example: the *military engineering* branch is an extremely broad topic. Further from the central node it allows more sophisticated siege equipment, fortifications and logistics options, and it branches in different directions (e.g. sapping vs. siege engines vs. infrastructure).
+
 #### Political and religious memes
 
 - Some memes represent **political ideals**. Having a government that is in alignment with your population's political ideals decreases dissidence.
@@ -62,7 +68,7 @@ Political memes and morale determine how compliant a population is with particul
 
 #### Antagonistic memes
 
-Some memes are antagonistic. A meme like "cottage industry" might reach 95% adoption in a settlement, but memes like "collective ownership" and "private property rights" (and other mutually antagonistic memes) compete with each other for adoption in any given settlement.
+Some memes are antagonistic. Feudalism and other power-structure/political memes are generally antagonistic to one another. A meme like "cottage industry" might reach 95% adoption in a settlement, but memes like "collective ownership" and "private property rights" (and other mutually antagonistic memes) compete with each other for adoption in any given settlement.
 
 #### What limits your actions
 
@@ -97,8 +103,8 @@ Most of these actions come in different flavors depending on government policies
 
 #### Raising forces
 
-- **Raise warbands:** requires the *tribalism* meme (the root meme, automatically present in every starting settlement).
-- **Raise levies:** requires the *feudalism* meme in that settlement. Replaces raising warbands.
+- **Raise warbands:** requires the *tribalism* meme (the root meme, automatically present in every starting settlement). Warbands are completely unpaid and automatically dissolve if loot is not forthcoming.
+- **Raise levies:** requires the *feudalism* meme in that settlement. Feudalism is an alternative to warbands: once it takes hold, levies must be raised instead of warbands. Levies don't depend on successful looting, but can only be in the field for a limited period, beyond which they have to be paid.
 - **Raise professional armies:** requires the *professional armies* meme in that settlement.
 
 #### Resources and economy
@@ -122,7 +128,7 @@ Most of these actions come in different flavors depending on government policies
 - **Disband:** increases satisfaction for warbands and levies; decreases satisfaction for professional armies.
 - **Toggle raiding/foraging posture:** when on, the army collects resources but is more vulnerable when defending. When off, there is no defense penalty.
 - **Train:** increases veterancy over time, up to a point, but the army is more vulnerable defensively while training. Training can never replace real combat experience.
-- **Bombard/sap:** bombarding requires siege engines, which require various levels of *siege engine* memes to construct. Sapping requires level *n* of the *military engineering* meme.
+- **Bombard/sap:** bombarding requires siege engines, which require various levels of *siege engine* memes to construct. Sapping requires progress along the sapping direction of the *military engineering* branch.
 - **Besiege:** cut off all routes to and from the settlement. Causes attrition on both sides unless the besieging army is well supplied.
 - **Create detachment:** break off a chunk of an army into a smaller army.
 - **Absorb detachment:** the opposite of creating a detachment.
@@ -141,7 +147,7 @@ These are gaps in the current description, listed so they can be decided later. 
 ### Meme Tree
 
 - **Spread:** How do memes travel between settlements (trade, migration, proximity, conquest, something else)? How fast, and can a player speed it up, slow it down, or block it?
-- **Radial layout:** What do the rings and directions of the radial tree represent (era, category, complexity)?
+- **Radial layout:** Distance from the central node means sophistication within a branch. Which top-level branches exist, and can branches connect or share prerequisites across each other?
 - **Player agency:** Since players don't pick memes directly, which levers do they have to encourage particular memes (e.g. shaping economic activity, leisure time, resource access)?
 - **Leisure time:** How is a population's leisure time determined, and what does it trade off against?
 - **Loss:** Can a settlement lose or forget a meme (e.g. through depopulation or destruction)?
@@ -171,8 +177,7 @@ These are gaps in the current description, listed so they can be decided later. 
 ### Player actions
 
 - **Promote/discourage memes:** What does promoting or discouraging a meme cost, and does it work through a mechanism (e.g. officials, temples, schools)?
-- **Levies vs. warbands:** Once a settlement has *feudalism*, can it still raise warbands, or does the option disappear?
-- **Meme levels:** Some memes have levels (e.g. *siege engine* memes, *military engineering* level *n*). How do meme levels work in general?
+- **Levy service limit:** How long can levies stay in the field unpaid, and what happens if they aren't paid after that?
 - **Orders and compliance:** Can armies refuse or partially carry out orders, as settlements can under Government (Grip)?
 - **Attract talent:** What counts as "open borders", and is it a diplomatic agreement or a policy?
 - **Force vs. volunteers:** How does the game pick between taxed, forced and volunteer labor? Is it a per-project choice?

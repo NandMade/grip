@@ -31,6 +31,8 @@ Memes do not arrive through a simple choice by the player. Whether a meme arises
 
 The speed with which memes arise depends in part on how much leisure time the population has.
 
+**Root meme:** *Tribalism* is the root meme and is automatically present in every starting settlement.
+
 #### Political and religious memes
 
 - Some memes represent **political ideals**. Having a government that is in alignment with your population's political ideals decreases dissidence.
@@ -66,6 +68,72 @@ Some memes are antagonistic. A meme like "cottage industry" might reach 95% adop
 
 Your officially adopted form of government, plus the distribution of memes across your domain, plus the satisfaction of your populace, practically limit the kinds of actions you can take and how you can take them.
 
+### Resources and logistics
+
+- Goods and resources are **not global**. Using them to build, make or supply anything requires transporting them to where they're needed. For example, to pay a professional army you have to move the gold, salt, etc. to it.
+- Because resources are local, a settlement can keep growing with no local farming at all, for example by importing food from another part of your domain.
+- This happens automatically as your people find opportunities for enrichment. Your people create their own trade routes, including with other polities if at peace and not blockaded, which increases their wealth and lets you extract more taxes from them.
+- Government routes can be one-way, to subsidize the growth of a settlement.
+- Some resources are perishable.
+
+### Player actions
+
+Most of these actions come in different flavors depending on government policies and memes.
+
+#### Memes
+
+- **Promote the spread of a meme**
+  - General spread
+  - Spread to a specific settlement
+- **Discourage the spread of a meme**
+  - General discouragement
+  - Discouragement in a specific settlement
+- **Attract talent:** increases the spread of a meme or meme category from neighboring polities, if borders are open.
+
+#### Construction
+
+- **Construct infrastructure/buildings within settlements:** options depend on local memes.
+- **Construct infrastructure between settlements:** requires the *civil service* meme if you don't want to use an army to build roads. Depending on infrastructure type, requires the *canals*, *railroads*, *highways* or *electricity* meme.
+
+#### Raising forces
+
+- **Raise warbands:** requires the *tribalism* meme (the root meme, automatically present in every starting settlement).
+- **Raise levies:** requires the *feudalism* meme in that settlement. Replaces raising warbands.
+- **Raise professional armies:** requires the *professional armies* meme in that settlement.
+
+#### Resources and economy
+
+- **Move polity resources:** transport goods to where they're used (see Resources and logistics).
+- **Establish supply/trade route:** like moving resources, but happens automatically on a recurring basis. A single route can carry goods in both directions. Unlike the trade routes your people create on their own, a government trade route lets you directly increase government resources (if it makes enough to pay the traders involved) and keep your armies supplied.
+- **Raise one-time tax**
+- **Establish recurring tax**
+- **Distribute government resources:** transfer government resources to private citizens to reward loyalty or satiate discontent.
+- **Seize private resources:** a less legitimate form of taxation that causes more dissatisfaction.
+
+#### Army orders
+
+- **March to location**
+- **Encamp:** requires the *encampment* meme.
+- **Dig in:** requires the *earthwork* meme. For taking a defensive position in an engagement, not for permanent or semi-permanent encampment.
+- **Garrison a settlement**
+- **Build road:** requires the *stone roads* meme or the *marsh roads* meme, depending on terrain. Roads increase the speed of army and trade travel, and slightly increase trade route volume.
+- **Build fort:** requires the *fortification* meme.
+- **Repress dissidents:** select certain religious or political memes and shift their balance in a settlement, at the cost of increased dissatisfaction.
+- **Disband:** increases satisfaction for warbands and levies; decreases satisfaction for professional armies.
+- **Toggle raiding/foraging posture:** when on, the army collects resources but is more vulnerable when defending. When off, there is no defense penalty.
+- **Train:** increases veterancy over time, up to a point, but the army is more vulnerable defensively while training. Training can never replace real combat experience.
+- **Bombard/sap:** bombarding requires siege engines, which require various levels of *siege engine* memes to construct. Sapping requires level *n* of the *military engineering* meme.
+- **Besiege:** cut off all routes to and from the settlement. Causes attrition on both sides unless the besieging army is well supplied.
+- **Create detachment:** break off a chunk of an army into a smaller army.
+- **Absorb detachment:** the opposite of creating a detachment.
+- **Purge:** armies have their own political and religious memes, which can make them disobedient depending on the memes officially adopted by the government. Purging addresses this but reduces veterancy dramatically.
+
+#### How actions are carried out
+
+- Taxes and expenditures can be **in kind**, not just in currency (but beware: some resources are perishable).
+- You can use **pure force** to make your people work on projects, although they still need to be fed, clothed and housed.
+- If you have enough good will from high satisfaction, some people will **volunteer**.
+
 ## Open questions
 
 These are gaps in the current description, listed so they can be decided later. None of them are decisions.
@@ -91,4 +159,20 @@ These are gaps in the current description, listed so they can be decided later. 
 - **Compliance in practice:** When a population doesn't comply, what happens? Is an order ignored, done partially, delayed, or met with unrest?
 - **Morale vs. satisfaction:** How do morale and satisfaction differ, and what raises or lowers each?
 - **Government forms:** Which forms of government exist, and how does the officially adopted one interact with the population's political memes?
-- **Armies:** Do armies have their own memes, morale and loyalty separate from the settlements they come from?
+- **Armies:** Armies carry their own political and religious memes. Do they also have morale and loyalty separate from their home settlements, and how do their memes change over time?
+
+### Resources and logistics
+
+- **Transport:** How do goods physically move (caravans, ships, carts)? Can they be intercepted, raided or lost?
+- **Perishability:** Which resources perish, and how fast?
+- **Private vs. government resources:** How are the two pools tracked, and where do government resources physically sit?
+- **Currency:** How does currency arise, and is it also local?
+
+### Player actions
+
+- **Promote/discourage memes:** What does promoting or discouraging a meme cost, and does it work through a mechanism (e.g. officials, temples, schools)?
+- **Levies vs. warbands:** Once a settlement has *feudalism*, can it still raise warbands, or does the option disappear?
+- **Meme levels:** Some memes have levels (e.g. *siege engine* memes, *military engineering* level *n*). How do meme levels work in general?
+- **Orders and compliance:** Can armies refuse or partially carry out orders, as settlements can under Government (Grip)?
+- **Attract talent:** What counts as "open borders", and is it a diplomatic agreement or a policy?
+- **Force vs. volunteers:** How does the game pick between taxed, forced and volunteer labor? Is it a per-project choice?

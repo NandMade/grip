@@ -329,8 +329,19 @@ Most of these actions come in different flavors depending on government policies
 
 **Generals** and **governors** exist as characters in the game. Spies can assassinate them (see Espionage). (Other politicians are axed for now; they don't add anything.)
 
-- **Generals** buff their army's morale, defense, attack and **maneuver** (how quickly the army adapts to changing battlefield conditions; essentially, formation-dependent units perform better).
-- **Governors** buff or debuff a settlement's building construction, infrastructure construction (by civil servants), taxation, the spread of certain memes, and defensive posture.
+#### Generals
+
+- Generals buff their army's morale, defense, attack and **maneuver** (how quickly the army adapts to changing battlefield conditions; essentially, formation-dependent units perform better).
+- **Origin:** a general appears when you raise an army and your officer pool has no generals, or comes from a **military academy**.
+- **Quality** is a function of overall army veterancy. Military academies ensure a minimum level of competence, and veterancy boosts it from there.
+- **Loyalty:** generals have their own loyalty. A poorly cared for army can become more loyal to its general than to its nation, which lets the general go rogue.
+
+#### Governors
+
+- Governors buff or debuff a settlement's building construction, infrastructure construction (by civil servants), taxation, the spread of certain memes, and defensive posture.
+- **Origin:** a governor appears when a settlement reaches a certain size, or comes from a **civil service academy**.
+- **Quality:** civil service academies ensure a certain degree of competence, boosted by certain memes.
+- **Loyalty:** governors have loyalty, but it only affects whether they surrender earlier or later in a siege.
 
 ### Espionage
 
@@ -347,7 +358,8 @@ Most of these actions come in different flavors depending on government policies
 
 #### Counter-espionage
 
-Enemy spies can be caught, and a caught spy has a chance of turning against their owner.
+- Enemy spies can be caught, and a caught spy has a chance of turning against their owner.
+- You can assign a spy to **counter-espionage**. You choose which areas to focus on (for example, protecting valuable scientific memes). The more areas, the more expensive it is.
 
 #### Spy actions
 
@@ -467,11 +479,9 @@ Losing control of all your settlements doesn't end the game. You become an **exi
 
 These follow from the pattern in the mechanics above: nothing in Grip is global or instant. Knowledge, goods, loyalty and information all live in specific places and have to travel, and every order is filtered through what the local population believes. Daniel liked these as proposals; their details are not decided.
 
-- **Governors and delegation** (governors are confirmed as characters; these details are still proposals): distant settlements can't be micromanaged, so you appoint local administrators with their own loyalty and competence. A strong governor is useful but also the most likely person to lead a splinter state.
 - **Disease and plague:** diseases spread along trade routes like memes. Medicine and sanitation memes form a subtree, and famine weakens resistance.
 - **Migration as a general system:** people move not only from starvation but for prosperity, persecution and war, carrying their language and religious memes with them.
 - **Succession crises:** the death of a ruler is a natural moment of weakness when factions test your grip.
-- **Military loyalty:** warbands want loot, and levies and armies need pay. An unpaid or victorious army far from home could back its general over you.
 - **Taxation as logistics:** wealth is local and has to be moved, so collecting tax is itself a logistics job, and heavy extraction costs satisfaction.
 
 ## Open questions
@@ -550,5 +560,4 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Espionage
 
-- **Counter-espionage:** Is there an active way to hunt enemy spies, or is catching them purely chance based on network size?
-- **Characters:** Where do generals and governors come from (appointed, born, promoted), and do they have loyalty or ambitions of their own?
+- **Characters:** What does a settlement's size threshold for producing a governor look like, and how are generals and governors assigned to armies and settlements?

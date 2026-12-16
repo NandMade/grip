@@ -327,9 +327,29 @@ Most of these actions come in different flavors depending on government policies
 
 ### Characters
 
-**Generals** and **governors** (and politicians in general) exist as characters in the game. Spies can assassinate them (see Espionage).
+**Generals** and **governors** exist as characters in the game. Spies can assassinate them (see Espionage). (Other politicians are axed for now; they don't add anything.)
+
+- **Generals** buff their army's morale, defense, attack and **maneuver** (how quickly the army adapts to changing battlefield conditions; essentially, formation-dependent units perform better).
+- **Governors** buff or debuff a settlement's building construction, infrastructure construction (by civil servants), taxation, the spread of certain memes, and defensive posture.
 
 ### Espionage
+
+#### Recruiting spies
+
+- Spies don't require a particular building, although a **spy agency** can later improve their effectiveness.
+- Memes don't unlock spies, but they unlock certain **spy actions**.
+
+#### Spy networks
+
+- Spies don't start relaying information instantly. It takes time to build up a **network**.
+- The more currency you budget for a network, the faster it's built. Local sympathy with your government's favored memes also speeds it up.
+- You specify a spy's **goals**. The more goals, the larger the network needed, and the larger the network, the more likely the spy is to get caught.
+
+#### Counter-espionage
+
+Enemy spies can be caught, and a caught spy has a chance of turning against their owner.
+
+#### Spy actions
 
 Spies can:
 
@@ -340,7 +360,7 @@ Spies can:
 - later on, make extremely rare memes (like *nuclear physics*) disappear from a settlement through assassination
 - **encourage dissident memes** and **raise guerrilla units**
 
-Spies also automatically report:
+Once their network is built, spies also automatically report:
 
 - the locations of armies in their neighborhood
 - the memes present in the settlement they are assigned to
@@ -530,6 +550,5 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Espionage
 
-- **Recruiting spies:** How are spies created and assigned to a settlement, and what memes or buildings do they require?
-- **Counter-espionage:** Can spies be detected, caught or turned?
-- **Characters:** What do generals, governors and other politicians do, and what attributes do they have?
+- **Counter-espionage:** Is there an active way to hunt enemy spies, or is catching them purely chance based on network size?
+- **Characters:** Where do generals and governors come from (appointed, born, promoted), and do they have loyalty or ambitions of their own?

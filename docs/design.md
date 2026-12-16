@@ -266,6 +266,8 @@ Slavery is a big part of the game, modeled as part of the historical simulation.
   - *Jubilee* (a Hebrew religious meme) converts slave resources into members of your population who operate at full productivity.
   - *Slave protections* (a Hebrew religious meme) makes slaves more content but lowers their productivity.
 - **Effect on your population's satisfaction:** slaves have the largest impact on your population's satisfaction until abolition comes along, at which point that dynamic inverts.
+  - Before abolition, the presence of slaves *increases* the satisfaction of free people.
+  - The larger the proportion of your population that holds the *abolitionism* meme, the more discontent slave presence makes them.
 - **Liberate slaves (player action):** can be done before abolition takes hold. It instantly converts slave resources into regular, more productive members of your population, but causes a massive, immediate hit to satisfaction in the settlement.
 
 ### Infrastructure and waterways
@@ -394,6 +396,5 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Slavery
 
-- **Satisfaction impact:** Before abolition, does holding slaves raise the free population's satisfaction (and lower it after abolition)? The current wording says the dynamic inverts but not which way it starts.
 - **Critical mass:** What adoption level of *equality* and *abolitionism* counts as critical mass, and what happens to existing slaves when slavery becomes disallowed?
 - **Unrest:** Can slaves revolt or flee, and do they carry their own memes and language?

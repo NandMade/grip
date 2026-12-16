@@ -523,7 +523,7 @@ These are gaps in the current description, listed so they can be decided later. 
 
 - **Splintering:** Can the player see a split coming, and can a split-off polity be won back other than by conquest?
 - **Hidden settlements:** How are bandit and dissident settlements discovered, and what can the player do about them once found?
-- **Armies:** Armies carry their own political and religious memes and have morale. Do they also have loyalty separate from their home settlements, and how do their memes change over time?
+- **Army memes:** Armies carry their own political and religious memes. How do an army's memes change over time (recruits, garrison location, campaigns)?
 
 ### Resources and logistics
 

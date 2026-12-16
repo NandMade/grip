@@ -124,7 +124,8 @@ Sympathetic settlements (sharing a language, religious memes or political memes)
 - **Transport capabilities depend on memes:** transporting liquids at all requires *pottery* at minimum. *Barrels* and *crates* make resource pickup and delivery more efficient.
 - **Substitution:** certain resources are substitutable. Clothing can be made from any plant or animal fiber resource, and some structures can be built with either wood or stone.
   - Substitutes differ in quality, and may differ in other ways too. For example, cotton and linen clothing are more of a luxury, whereas wool clothing is more insulating.
-  - Armies can suffer terrible attrition if they aren't properly equipped for the weather or climate.
+  - Stone structures are significantly more durable and flame resistant than wood. For non-defensive structures in settlements, this is mainly reflected in maintenance costs.
+  - Armies can suffer terrible attrition if they aren't properly equipped for the weather or climate. An army is equipped for cold climates if it has warm clothes protecting the whole body and extremities. That is essentially the only climate/weather equipment requirement.
 
 ### Seasons, weather, agriculture and food preservation
 
@@ -416,5 +417,3 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Natural resources
 
-- **Wood vs. stone:** How do wood and stone structures differ (durability, cost, fire, defense)?
-- **Climate attrition:** How does the game decide whether an army is properly equipped for the weather or climate?

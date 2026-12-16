@@ -197,7 +197,7 @@ Most of these actions come in different flavors depending on government policies
 
 #### Multiculturalism
 
-- The *multiculturalism* meme increases satisfaction and conflicts between settlements with differing political memes, but it also nerfs your ability to promote or discourage meme spread.
+- The *multiculturalism* meme increases satisfaction and decreases conflict between and within settlements that have a lot of conflicting memes, but it also nerfs your ability to promote or discourage meme spread.
 - So you could essentially become hostage to your own population's preferred memes.
 
 ### Infrastructure and waterways
@@ -300,7 +300,6 @@ These are gaps in the current description, listed so they can be decided later. 
 - **Moving the administration:** What does moving it cost, how long does it take, and what happens to regions it moves away from?
 - **Disabled actions:** Which player actions does each democratic or free-market policy disable?
 - **Elections:** How often are elections held, how is popularity of a meme measured (adoption share, population-weighted), and how do you regain office after becoming a minority leader?
-- **Multiculturalism:** Does it increase conflict between settlements with differing political memes, or reduce it? (The current wording reads as "increases", to be confirmed.)
 
 ### Infrastructure, waterways and victory
 

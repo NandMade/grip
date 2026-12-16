@@ -200,6 +200,22 @@ Most of these actions come in different flavors depending on government policies
 - The *multiculturalism* meme increases satisfaction and decreases conflict between and within settlements that have a lot of conflicting memes, but it also nerfs your ability to promote or discourage meme spread.
 - So you could essentially become hostage to your own population's preferred memes.
 
+### Equipping armies
+
+Equipping armies is one of the big logistics problems in the game.
+
+- **Warbands and levies** (under tribalism and feudalism) equip themselves with arms and armor of varying quality from privately held stocks. You can always supply them with better equipment, which returns to the state/polity when they disband.
+- **Mercenaries** work similarly.
+- **Professional soldiers**, recruited from the civilian population, get all of their equipment from the state.
+- Upgrading equipment means seeing to its manufacture and its transportation to the units that need it.
+
+### Classes
+
+- Different memes unlock different classes (such as *plebeians*).
+- Different classes favor different memes and have different levels of satisfaction and loyalty.
+- Your practical available manpower for military recruitment depends on how loyal each class is.
+- Keeping plebeians happy makes them trustworthy soldiers, but earning their loyalty could drain the treasury.
+
 ### Infrastructure and waterways
 
 #### Infrastructure types
@@ -307,3 +323,11 @@ These are gaps in the current description, listed so they can be decided later. 
 - **Meme Lord:** What earns the "Meme Lord" achievement, and is it the only win condition?
 - **Title:** *Grip*, *Meme Lord*, or *Grip: Meme Lord*?
 - **Exile:** What can an exiled leader still do besides appealing to other polities, and what do those polities get in return for helping?
+
+### Equipping armies and classes
+
+- **Mercenaries:** How are mercenaries hired, paid and dismissed? There is no "hire mercenaries" player action yet.
+- **Equipment quality:** How is equipment quality modeled (tiers, per-item stats), and how does it affect combat?
+- **Private stocks:** How are privately held arms tracked, and can the state seize or buy them?
+- **Classes:** Which classes exist, which memes unlock them, and can one person or settlement belong to several?
+- **Loyalty and manpower:** How does a class's loyalty translate into available recruits, and what happens if you recruit from a disloyal class?

@@ -156,6 +156,7 @@ Some memes are antagonistic. Feudalism and other power-structure/political memes
   - the likelihood that your actions will be resisted,
   - satisfaction, and
   - economic productivity.
+- **Suppression policies** such as *censorship*, *martial law* and *political imprisonment* are how you discourage a specific meme. All of them lower satisfaction and productivity, and some may not be available depending on your power structure.
 - In general, the more economic activity a set of power structures and policies provides, the less direct control you have over your polity.
 
 #### What limits your actions
@@ -238,6 +239,7 @@ Most of these actions come in different flavors depending on government policies
 
 - **Patronize/subsidize a meme:** allot any resource or collection of resources as an ongoing subsidy for a particular meme in a particular settlement. The meme then spreads significantly faster than normal. This is the lever for encouraging a specific, arbitrary meme to spread from one settlement to another.
 - **Promote / discourage the spread of a meme** (general, or in a specific settlement). *Under review: Daniel isn't certain promoting should be an abstract action at all; it may depend on the type of meme. Favored memes, trade routes, subsidies and buildings already drive spread.*
+- **Suppression policies:** to discourage a specific meme, adopt suppression policies (see Power structures and policies).
 - **Forced relocation:** move population between settlements (carrying their memes). Can be performed at any time, provided you have the right power structure, sufficient obedience and the required meme.
 - **Attract talent:** increases the spread of a meme or meme category from neighboring polities, if borders are open.
 
@@ -402,7 +404,7 @@ Victory is defined by the proportion of the world's population, wealth and milit
 | Goal | Share | Game length |
 | --- | --- | --- |
 | Hegemon | 20% | Shorter game |
-| World power / superpower | 40% | Longer game |
+| Global superpower | 40% | Longer game |
 | Global Empire | 60% | Really long game |
 | World domination | 100% | A real challenge |
 
@@ -425,14 +427,10 @@ These follow from the pattern in the mechanics above: nothing in Grip is global 
 
 These are gaps in the current description, listed so they can be decided later. None of them are decisions.
 
-### General
-
-- **Victory tier name:** Is the 40% tier called "world power" or "superpower"?
-
 ### Meme Tree
 
 - **Radial layout:** Distance from the central node means sophistication within a branch. Which top-level branches exist, and can branches connect or share prerequisites across each other?
-- **Promote/discourage:** Should a general promote/discourage action exist at all, or only subsidies, favored memes and buildings? Is there an equivalent lever to *discourage* a specific meme?
+- **Promote/discourage:** Now that subsidies promote and suppression policies discourage specific memes, should the abstract promote/discourage action be removed?
 - **Visibility:** How much does the player know about which memes exist where, including in other civilizations' settlements?
 
 ### Government (Grip)

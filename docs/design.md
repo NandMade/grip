@@ -93,6 +93,7 @@ Your officially adopted form of government, plus the distribution of memes acros
 - How people respond to starvation depends on its cause:
   - **Siege:** people can't escape, and unrest wouldn't change anything.
   - **Mismanagement or crop failure:** people start to migrate and may agitate.
+    - Migrants go to neighboring settlements that have food. If no neighboring settlement has food either, they die.
 - Trade routes and supply routes can compensate for crop failure, provided the food being transported is stable enough to survive the journey.
 
 ### Player actions
@@ -203,5 +204,4 @@ These are gaps in the current description, listed so they can be decided later. 
 - **Weather:** How is weather modeled (per region, per season, random events, climate trends)? How directly does it drive crop failure?
 - **Latitude:** How do seasons and growing periods differ outside temperate latitudes (tropical, arid, polar)?
 - **Storage:** Do preserved foods still decay slowly, and do they need storage buildings or other infrastructure?
-- **Migration:** Where do migrants fleeing starvation go?
 - **Soil depletion:** How fast does soil deplete, and is depletion visible to the player?

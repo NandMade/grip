@@ -100,7 +100,7 @@ Settlements don't have morale. **Morale** applies only to armies and army units 
 Legitimacy combines:
 
 - how well government-favored memes align with the population's favored memes, and
-- how effective your rule is: military victories, and a superior economy, health and public safety compared to neighboring polities.
+- how effective your rule is (your **leadership competence**): military victories, and a superior economy, health and public safety compared to neighboring polities.
 
 How much neighboring polities' relative prosperity, health and public safety affect your legitimacy depends on communication and trade infrastructure. Early on, only immediate neighbors have an effect.
 - Even in territory that technically "belongs" to you, bandits, dissidents and independent-minded people can gather and form settlements that you may initially know nothing about.
@@ -113,11 +113,11 @@ How much neighboring polities' relative prosperity, health and public safety aff
 
 #### Compliance and dissatisfaction
 
-Political memes and morale determine how compliant a population is with particular decrees and orders you issue, and how dissatisfied those orders make it.
+Political memes and a population's **confidence in secession** (how likely a settlement or group of settlements thinks a successful secession would be) determine how compliant it is with particular decrees and orders you issue, and how dissatisfied those orders make it.
 
-> Example: a population where communist political memes have taken hold and morale is low will comply with almost anything you command, and its dissatisfaction will rise less than the same command issued to a population with republican memes and high morale.
+**Obedience** is a function of power structure, relevant memes and satisfaction. At high satisfaction, people may do what you say simply because they like you, not because they are obliged to.
 
-*Note: settlement morale has since been dropped (morale applies only to armies). See Open questions for what replaces it here.*
+> Example: a population where communist political memes have taken hold and confidence in secession is low will comply with almost anything you command, and its dissatisfaction will rise less than the same command issued to a population with republican memes and high confidence in secession.
 
 #### Antagonistic memes
 
@@ -147,7 +147,7 @@ Grip is all about maintaining control over an increasingly unwieldy empire. Outr
 - **Intimidation:** a neighboring polity might be cowed into submission simply because you have a vastly larger military.
 - **Client states:** acquired by offering protection, or some other incentive, such as the spread of valuable memes or valuable resources.
 - **Defection:** settlements with similar political and religious memes and similar languages resonate. Sympathetic settlements might simply defect to your polity if your leadership is competent, or away from it if your leadership is incompetent.
-  - **Leadership competence** comes from military victories (successful defense or offense), economic prosperity and population satisfaction.
+  - **Leadership competence** comes from military victories (successful defense or offense), economic prosperity and population satisfaction. It is the same thing as the effectiveness-of-rule part of legitimacy (see Government).
   - Competence is judged for the polity as a whole. The bigger the contrast in competence between the polities of neighboring settlements, the more likely one of those settlements is to defect.
 - **Hostages:** you can take hostages from a defeated foe to encourage compliance without having to babysit them militarily.
 
@@ -158,7 +158,8 @@ Sympathetic settlements (sharing a language, religious memes or political memes)
 #### Levels of control over your own settlements
 
 - A settlement can be under a **military government** while it is being assimilated, and then a **civilian government** after assimilation.
-- A settlement can be granted **citizenship**: increased meme spread from that settlement, increased satisfaction, and other benefits (TBD).
+- A settlement can be granted **citizenship**: increased meme spread from that settlement, and increased satisfaction, productivity and legitimacy, at the expense of control and obedience.
+  - Lower-class people who hold the *citizenship* meme and have been granted citizenship are called **plebeians**.
 
 ### Resources and logistics
 
@@ -334,7 +335,7 @@ Equipment is even more consequential than veterancy.
 - Classes are the economic strata: **lower class**, **middle class** and **upper class**.
 - Different classes favor different memes and have different levels of satisfaction and loyalty.
 - Your practical available manpower for military recruitment depends on how loyal each class is.
-- Keeping the lower class (e.g. plebeians) happy makes them trustworthy soldiers, but earning their loyalty could drain the treasury.
+- Keeping plebeians (lower-class citizens) happy makes them trustworthy soldiers, but earning their loyalty could drain the treasury.
 
 ### Slavery
 
@@ -401,7 +402,6 @@ These are gaps in the current description, listed so they can be decided later. 
 
 - **Adoption:** Memes have an adoption percentage per settlement. How does adoption grow or shrink, and how do antagonistic memes compete (zero-sum share, suppression, something else)?
 - **Splintering:** Can the player see a split coming, and can a split-off polity be won back other than by conquest?
-- **Compliance factor:** The compliance example uses settlement morale, which has been dropped. Does satisfaction take its place there?
 - **Hidden settlements:** How are bandit and dissident settlements discovered, and what can the player do about them once found?
 - **Armies:** Armies carry their own political and religious memes and have morale. Do they also have loyalty separate from their home settlements, and how do their memes change over time?
 
@@ -427,12 +427,12 @@ These are gaps in the current description, listed so they can be decided later. 
 ### Control
 
 - **Language memes:** How do multiple languages coexist in one settlement?
-- **Leadership competence:** How quickly does competence change after a victory, defeat or economic shift? Is competence (under Control) the same thing as the "effectiveness of rule" part of legitimacy?
+- **Leadership competence:** How quickly does competence change after a victory, defeat or economic shift?
 - **Client states:** What do client states owe you (tribute, troops, meme alignment), and how can the relationship end?
 - **Intimidation:** Is submission through military size automatic, a diplomatic action, or a choice made by the other polity's simulation?
 - **Hostages:** Who are hostages (rulers' family, notables), what happens if the foe breaks compliance, and do hostages carry memes?
 - **Assimilation:** What drives assimilation and how long does it take? What changes under military vs. civilian government?
-- **Citizenship:** What are the other benefits, and are there costs or prerequisites for granting it?
+- **Citizenship:** Does granting citizenship require the *citizenship* meme in the settlement, and are there other prerequisites?
 
 ### Administration, direct control and exile
 

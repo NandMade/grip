@@ -150,6 +150,8 @@ Most of these actions come in different flavors depending on government policies
 - **Raise levies:** requires the *feudalism* meme in that settlement. Feudalism is an alternative to warbands: once it takes hold, levies must be raised instead of warbands. Levies don't depend on successful looting, but can only be in the field unpaid for six months (a simplification), beyond which they have to be paid. Unpaid levies past that point automatically disband.
 - **Raise professional armies:** requires the *professional armies* meme in that settlement.
 - **Hire mercenaries:** mercenaries can only be paid in precious metals, currency or plunder. They cause trouble when they aren't employed, so you either have to keep employing them or crush them.
+  - **Sources:** mercenaries can be hired from neighboring polities, arise from the disbanding of professional soldiers, or assemble organically during hard economic times.
+  - **Trouble:** unemployed mercenaries cause dissatisfaction in their neighborhood, representing their bad and sometimes rapacious behavior. If they smell blood in the water, they might even take over a settlement.
 
 #### Resources and economy
 
@@ -327,7 +329,7 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Equipping armies and classes
 
-- **Mercenaries:** Where do mercenaries come from (a class, foreign bands, a meme), and what kind of trouble do unemployed mercenaries cause?
+- **Mercenary takeovers:** What counts as "blood in the water" (weak garrison, low satisfaction, unpaid wages), and what kind of polity does a mercenary-held settlement become?
 - **Equipment quality:** How is equipment quality modeled (tiers, per-item stats), and how does it affect combat?
 - **Private stocks:** How are privately held arms tracked, and can the state seize or buy them?
 - **Classes:** Which classes exist, which memes unlock them, and can one person or settlement belong to several?

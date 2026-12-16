@@ -149,6 +149,7 @@ Most of these actions come in different flavors depending on government policies
 - **Raise warbands:** requires the *tribalism* meme (the root meme, automatically present in every starting settlement). Warbands are completely unpaid and automatically dissolve if loot is not forthcoming.
 - **Raise levies:** requires the *feudalism* meme in that settlement. Feudalism is an alternative to warbands: once it takes hold, levies must be raised instead of warbands. Levies don't depend on successful looting, but can only be in the field unpaid for six months (a simplification), beyond which they have to be paid. Unpaid levies past that point automatically disband.
 - **Raise professional armies:** requires the *professional armies* meme in that settlement.
+- **Hire mercenaries:** mercenaries can only be paid in precious metals, currency or plunder. They cause trouble when they aren't employed, so you either have to keep employing them or crush them.
 
 #### Resources and economy
 
@@ -205,7 +206,7 @@ Most of these actions come in different flavors depending on government policies
 Equipping armies is one of the big logistics problems in the game.
 
 - **Warbands and levies** (under tribalism and feudalism) equip themselves with arms and armor of varying quality from privately held stocks. You can always supply them with better equipment, which returns to the state/polity when they disband.
-- **Mercenaries** work similarly.
+- **Mercenaries** work similarly (see Hire mercenaries under Player actions).
 - **Professional soldiers**, recruited from the civilian population, get all of their equipment from the state.
 - Upgrading equipment means seeing to its manufacture and its transportation to the units that need it.
 
@@ -326,7 +327,7 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Equipping armies and classes
 
-- **Mercenaries:** How are mercenaries hired, paid and dismissed? There is no "hire mercenaries" player action yet.
+- **Mercenaries:** Where do mercenaries come from (a class, foreign bands, a meme), and what kind of trouble do unemployed mercenaries cause?
 - **Equipment quality:** How is equipment quality modeled (tiers, per-item stats), and how does it affect combat?
 - **Private stocks:** How are privately held arms tracked, and can the state seize or buy them?
 - **Classes:** Which classes exist, which memes unlock them, and can one person or settlement belong to several?

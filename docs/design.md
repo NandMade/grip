@@ -212,6 +212,40 @@ Equipping armies is one of the big logistics problems in the game.
 - **Professional soldiers**, recruited from the civilian population, get all of their equipment from the state.
 - Upgrading equipment means seeing to its manufacture and its transportation to the units that need it.
 
+### Combat
+
+#### Map
+
+The map is continuous rather than divided into hexes.
+
+#### Veterancy
+
+- Units have a veterancy level that has a big impact on their offensive and defensive combat performance and on their morale.
+- Green troops are more likely to break and suffer catastrophic losses.
+
+#### Equipment, formations and tactics
+
+Equipment is even more consequential than veterancy.
+
+- Weapons come with memes and unlock formations. For example, the *sarissa* comes with the *phalanx* meme, and troops equipped with it can maneuver as a phalanx.
+- Veterancy has a big impact on the efficacy of formation-dependent tactics.
+- The direction a unit is facing matters for formation-dependent tactics.
+- Other examples of formation-based tactics: maniples, shield walls, pike walls and ranked firing.
+- **Mixed equipment** within a unit can also unlock tactics:
+  - Bows/slings and non-directional weapons can unlock the **box formation**, whose efficacy also depends on veterancy.
+  - Early firearms and pikes unlock **pike and shot** formations.
+
+#### Weapons
+
+- Besides unlocking formations and tactics, weapons determine a unit's **attack value** and **range**.
+- Melee has range zero. Everything else is some kind of missile weapon, small arms, siege engine, tank or artillery piece.
+- Weapons whose attack values are similar to the opponent's armor defense values result in slow losses and drawn-out battles.
+
+#### Armor and mounts
+
+- The quality and type of armor affect casualties and mobility during battle rounds.
+- Mounts increase mobility, but mounted troops require four times the food supplies when pasture is unavailable.
+
 ### Classes
 
 - Different memes unlock different classes (such as *plebeians*).
@@ -333,3 +367,12 @@ These are gaps in the current description, listed so they can be decided later. 
 - **Private stocks:** How are privately held arms tracked, and can the state seize or buy them?
 - **Classes:** Which classes exist, which memes unlock them, and can one person or settlement belong to several?
 - **Loyalty and manpower:** How does a class's loyalty translate into available recruits, and what happens if you recruit from a disloyal class?
+
+### Combat
+
+- **Battle resolution:** Battles happen in rounds. How long is a round, and is combat resolved automatically, or does the player control units during battle?
+- **Continuous map:** How are movement, positioning, facing and terrain represented without hexes?
+- **Attack vs. armor:** What happens when attack is much higher or much lower than armor (fast losses, no damage at all)?
+- **Formations:** Does a formation have to be chosen by the player, or does a unit use the best formation it has unlocked automatically?
+- **Veterancy:** How many veterancy levels are there, and how does combat experience raise veterancy beyond what training allows?
+- **Weapon memes:** Do weapons always come with a meme (as the sarissa comes with *phalanx*), or can a settlement produce a weapon it lacks the meme to use well?

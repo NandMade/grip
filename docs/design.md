@@ -414,6 +414,3 @@ These are gaps in the current description, listed so they can be decided later. 
 
 - **Critical mass:** What adoption level of *equality* and *abolitionism* counts as critical mass, and what happens to existing slaves when slavery becomes disallowed?
 - **Unrest:** Can slaves revolt or flee, and do they carry their own memes and language?
-
-### Natural resources
-

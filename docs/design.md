@@ -125,7 +125,7 @@ Sympathetic settlements (sharing a language, religious memes or political memes)
 - **Substitution:** certain resources are substitutable. Clothing can be made from any plant or animal fiber resource, and some structures can be built with either wood or stone.
   - Substitutes differ in quality, and may differ in other ways too. For example, cotton and linen clothing are more of a luxury, whereas wool clothing is more insulating.
   - Stone structures are significantly more durable and flame resistant than wood. For non-defensive structures in settlements, this is mainly reflected in maintenance costs.
-  - Armies can suffer terrible attrition if they aren't properly equipped for the weather or climate. An army is equipped for cold climates if it has warm clothes protecting the whole body and extremities. That is essentially the only climate/weather equipment requirement.
+  - Armies can suffer terrible attrition if they aren't properly equipped for the weather or climate. An army is equipped for cold climates if it has warm clothes protecting the whole body and extremities. Warm clothing can come from wool or fur, and in the modern era *synthetic fibers* unlock synthetic cold-weather gear. That is essentially the only climate/weather equipment requirement.
 
 ### Seasons, weather, agriculture and food preservation
 

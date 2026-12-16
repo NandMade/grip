@@ -4,7 +4,7 @@ This document collects Grip's mechanics as they are described. It records design
 
 ## Overview
 
-Grip is a 4X civilization simulator whose mechanics aim to be hyper-realistic. It deliberately bucks the conventions of the genre, primarily those of Sid Meier's *Civilization* franchise and *Humankind*.
+Grip is a 4X civilization simulator whose mechanics aim to be hyper-realistic. (A candidate title or subtitle is *Grip: Meme Lord*; not decided.) It deliberately bucks the conventions of the genre, primarily those of Sid Meier's *Civilization* franchise and *Humankind*.
 
 ## Mechanics
 
@@ -190,6 +190,32 @@ Most of these actions come in different flavors depending on government policies
 - **Democratic and free-market memes:** the more democratic and free-market memes take root in your polity, the more prosperous it becomes, but settlements also become more resistant to your interference. Adopting those memes as official government policy disables certain player actions in exchange for an additional prosperity boost.
 - **Democratic and republican memes are high risk, high reward:** significant increases in satisfaction and prosperity come with the risk of being voted out of office. That makes you a **minority leader**, which further limits the actions you can take.
 
+#### Elections
+
+- Elections occur periodically, involving multiple parties that represent the different competing political and religious memes present throughout your polity.
+- You win elections by adopting the most popular memes as official government policy. This is sometimes bad, because those memes might have bad consequences (e.g. *collective ownership*).
+
+#### Multiculturalism
+
+- The *multiculturalism* meme increases satisfaction and conflicts between settlements with differing political memes, but it also nerfs your ability to promote or discourage meme spread.
+- So you could essentially become hostage to your own population's preferred memes.
+
+### Infrastructure and waterways
+
+#### Infrastructure types
+
+Infrastructure types include stone roads, canals, railroads, high-speed rail and highways (each unlocked by its own meme; see Player actions).
+
+#### Waterways
+
+- Waterways are absolutely critical for most of the game.
+- Rivers, lakes, inland seas and oceans allow early bulk transportation of goods.
+- Rivers also provide hydro power for mills and electric dams.
+
+### Victory: Meme Lord
+
+The final achievement of the game is **"Meme Lord."**
+
 ### Losing all settlements (exile)
 
 Losing control of all your settlements doesn't end the game. You become an **exiled** prince, king or president, and must appeal to other polities for support in reclaiming or liberating your territory. That's impossible if it isn't in the interest of any of those polities.
@@ -273,5 +299,12 @@ These are gaps in the current description, listed so they can be decided later. 
 
 - **Moving the administration:** What does moving it cost, how long does it take, and what happens to regions it moves away from?
 - **Disabled actions:** Which player actions does each democratic or free-market policy disable?
-- **Elections:** How and when are elections held, and how do you regain office after becoming a minority leader?
+- **Elections:** How often are elections held, how is popularity of a meme measured (adoption share, population-weighted), and how do you regain office after becoming a minority leader?
+- **Multiculturalism:** Does it increase conflict between settlements with differing political memes, or reduce it? (The current wording reads as "increases", to be confirmed.)
+
+### Infrastructure, waterways and victory
+
+- **Infrastructure:** What does each infrastructure type do differently (speed, capacity, cost, terrain)? Do waterways need memes (boats, ships) to use?
+- **Meme Lord:** What earns the "Meme Lord" achievement, and is it the only win condition?
+- **Title:** *Grip*, *Meme Lord*, or *Grip: Meme Lord*?
 - **Exile:** What can an exiled leader still do besides appealing to other polities, and what do those polities get in return for helping?

@@ -151,7 +151,7 @@ Most of these actions come in different flavors depending on government policies
 - **Raise professional armies:** requires the *professional armies* meme in that settlement.
 - **Hire mercenaries:** mercenaries can only be paid in precious metals, currency or plunder. They cause trouble when they aren't employed, so you either have to keep employing them or crush them.
   - **Sources:** mercenaries can be hired from neighboring polities, arise from the disbanding of professional soldiers, or assemble organically during hard economic times.
-  - **Trouble:** unemployed mercenaries cause dissatisfaction in their neighborhood, representing their bad and sometimes rapacious behavior. If they smell blood in the water, they might even take over a settlement.
+  - **Trouble:** unemployed mercenaries cause dissatisfaction in their neighborhood, representing their bad and sometimes rapacious behavior. If they smell blood in the water (your rule is weak: your army is small and your coffers are well endowed), they might even take over a settlement. A settlement captured by mercenaries becomes an independent polity.
 
 #### Resources and economy
 
@@ -329,7 +329,6 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Equipping armies and classes
 
-- **Mercenary takeovers:** What counts as "blood in the water" (weak garrison, low satisfaction, unpaid wages), and what kind of polity does a mercenary-held settlement become?
 - **Equipment quality:** How is equipment quality modeled (tiers, per-item stats), and how does it affect combat?
 - **Private stocks:** How are privately held arms tracked, and can the state seize or buy them?
 - **Classes:** Which classes exist, which memes unlock them, and can one person or settlement belong to several?

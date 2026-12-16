@@ -346,7 +346,7 @@ The player can steer, and even force, the creation of a settlement:
 - **Economic incentives to relocate:** incentives can take the form of any resource, and can target a specific spot.
 - **Organic growth of strategic nodes:**
   - A **permanent fort** can turn into a fortified settlement the longer it's garrisoned, as people make a living serving the soldiers stationed there.
-  - **Inns and livery stables/mount-changing stations** are upgrades to existing infrastructure connections. They can be added to a road to speed up messengers and trade routes. One of those stations can grow into a settlement as more and more weary travelers use it as a way station.
+  - **Inns and livery stables/mount-changing stations** are upgrades to existing infrastructure connections and require the *administrative infrastructure* meme. They can be added to a road to speed up messengers and trade routes. One of those stations can grow into a settlement as more and more weary travelers use it as a way station.
   - **Resource extraction operations** can attract people looking to serve and supply miners, oil rig workers, etc.
   - Each turn, a strategic node has a small but non-zero chance of becoming a settlement, reduced by the proximity of existing settlements.
 
@@ -587,7 +587,3 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Espionage
 
-
-### Founding settlements
-
-- **Way stations:** Which memes do inns and livery stables require?

@@ -370,7 +370,7 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Combat
 
-- **Battle resolution:** Battles happen in rounds. How long is a round, and is combat resolved automatically, or does the player control units during battle?
+- **Battle resolution:** Battles happen in rounds. How long is a round? Leaning toward automatic resolution to keep the focus on grand strategy and logistics, with manual battles possibly in a later iteration (not decided).
 - **Continuous map:** How are movement, positioning, facing and terrain represented without hexes?
 - **Attack vs. armor:** What happens when attack is much higher or much lower than armor (fast losses, no damage at all)?
 - **Formations:** Does a formation have to be chosen by the player, or does a unit use the best formation it has unlocked automatically?

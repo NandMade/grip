@@ -74,6 +74,26 @@ Some memes are antagonistic. Feudalism and other power-structure/political memes
 
 Your officially adopted form of government, plus the distribution of memes across your domain, plus the satisfaction of your populace, practically limit the kinds of actions you can take and how you can take them.
 
+### Control
+
+Grip is all about maintaining control over an increasingly unwieldy empire. Outright conquest is just one way of asserting control over neighboring polities.
+
+#### Ways to gain control over neighbors
+
+- **Intimidation:** a neighboring polity might be cowed into submission simply because you have a vastly larger military.
+- **Client states:** acquired by offering protection, or some other incentive, such as the spread of valuable memes or valuable resources.
+- **Defection:** settlements with similar political and religious memes and similar languages resonate. Sympathetic settlements might simply defect to your polity if your leadership is competent, or away from it if your leadership is incompetent.
+- **Hostages:** you can take hostages from a defeated foe to encourage compliance without having to babysit them militarily.
+
+#### Visibility through sympathy
+
+Sympathetic settlements (sharing a language, religious memes or political memes) give you some visibility into what's going on in neighboring polities.
+
+#### Levels of control over your own settlements
+
+- A settlement can be under a **military government** while it is being assimilated, and then a **civilian government** after assimilation.
+- A settlement can be granted **citizenship**: increased meme spread from that settlement, increased satisfaction, and other benefits (TBD).
+
 ### Resources and logistics
 
 - Goods and resources are **not global**. Using them to build, make or supply anything requires transporting them to where they're needed. For example, to pay a professional army you have to move the gold, salt, etc. to it.
@@ -205,3 +225,13 @@ These are gaps in the current description, listed so they can be decided later. 
 - **Latitude:** How do seasons and growing periods differ outside temperate latitudes (tropical, arid, polar)?
 - **Storage:** Do preserved foods still decay slowly, and do they need storage buildings or other infrastructure?
 - **Soil depletion:** How fast does soil deplete, and is depletion visible to the player?
+
+### Control
+
+- **Languages:** How are languages modeled? Are they memes, and do they spread and diverge like memes?
+- **Leadership competence:** What makes your leadership competent or incompetent, and who are the leaders (the player, characters, officials)?
+- **Client states:** What do client states owe you (tribute, troops, meme alignment), and how can the relationship end?
+- **Intimidation:** Is submission through military size automatic, a diplomatic action, or a choice made by the other polity's simulation?
+- **Hostages:** Who are hostages (rulers' family, notables), what happens if the foe breaks compliance, and do hostages carry memes?
+- **Assimilation:** What drives assimilation and how long does it take? What changes under military vs. civilian government?
+- **Citizenship:** What are the other benefits, and are there costs or prerequisites for granting it?

@@ -250,6 +250,7 @@ Most of these actions come in different flavors depending on government policies
 
 - **Patronize/subsidize a meme:** allot any resource or collection of resources as an ongoing subsidy for a particular meme in a particular settlement. The meme then spreads significantly faster than normal. This is the lever for encouraging a specific, arbitrary meme to spread from one settlement to another.
 - **Suppression policies:** to discourage a specific meme, adopt suppression policies (see Power structures and policies).
+- **Offer economic incentives to relocate:** encourage people to move, including to found a new settlement (see Founding settlements).
 - **Forced relocation:** move population between settlements (carrying their memes). Can be performed at any time, provided you have the right power structure, sufficient obedience and the required meme.
 - **Attract talent:** increases the spread of a meme or meme category from neighboring polities, if borders are open.
 
@@ -325,11 +326,34 @@ Most of these actions come in different flavors depending on government policies
 - The *multiculturalism* meme increases satisfaction and decreases conflict between and within settlements that have a lot of conflicting memes, but it also nerfs your ability to promote or discourage meme spread.
 - So you could essentially become hostage to your own population's preferred memes.
 
+### Founding settlements
+
+#### Organic founding
+
+Settlements spring up automatically when:
+
+- your people seek opportunities to shape their own destiny,
+- existing settlements become overcrowded relative to their infrastructure, or
+- resources in a settlement become scarce.
+
+For this reason, early-game growth is mostly horizontal.
+
+#### Steering settlement creation
+
+The player can steer, and even force, the creation of a settlement:
+
+- **Forced population transfer:** potentially a very large hit to satisfaction, especially if the origin settlement was well supplied (see Forced relocation under Player actions).
+- **Economic incentives to relocate.**
+- **Organic growth of strategic nodes:**
+  - A **permanent fort** can turn into a fortified settlement the longer it's garrisoned, as people make a living serving the soldiers stationed there.
+  - **Inns and mount-changing stations** can be added to a road to speed up messengers and trade routes. One of those stations can grow into a settlement as more and more weary travelers use it as a way station.
+  - **Resource extraction operations** can attract people looking to serve and supply miners, oil rig workers, etc.
+
 ### Characters
 
 **Generals** and **governors** exist as characters in the game. Spies can assassinate them (see Espionage). (Other politicians are axed for now; they don't add anything.)
 
-The player assigns generals and governors to whatever settlement they want.
+The player assigns generals to any army and governors to any settlement.
 
 #### Generals
 
@@ -341,7 +365,7 @@ The player assigns generals and governors to whatever settlement they want.
 #### Governors
 
 - Governors buff or debuff a settlement's building construction, infrastructure construction (by civil servants), taxation, the spread of certain memes, and defensive posture.
-- **Origin:** a governor appears when a settlement reaches a certain size, or comes from a **civil service academy**.
+- **Origin:** a governor appears when a settlement reaches 5,000 people, or comes from a **civil service academy**.
 - **Quality:** civil service academies ensure a certain degree of competence, boosted by certain memes.
 - **Loyalty:** governors have loyalty, but it only affects whether they surrender earlier or later in a siege.
 
@@ -562,4 +586,9 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Espionage
 
-- **Characters:** What settlement size produces a governor?
+
+### Founding settlements
+
+- **Thresholds:** How long must a fort be garrisoned, or a way station or extraction site be used, before it becomes a settlement?
+- **Relocation incentives:** What form do economic incentives take (resources paid to settlers, tax breaks), and can they target a specific location?
+- **Way stations:** Are inns and mount-changing stations a separate construction action, and which memes do they require?

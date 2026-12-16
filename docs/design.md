@@ -111,6 +111,17 @@ Sympathetic settlements (sharing a language, religious memes or political memes)
 - Government routes can be one-way, to subsidize the growth of a settlement.
 - Some resources are perishable.
 
+### Natural resources
+
+- Raw natural resources are realistically distributed on the map.
+- **Climate and crops:** climate dictates which crops can be grown until the *greenhouse* meme is unlocked. Greenhouses allow crops to be grown in inhospitable climates, at significantly reduced productivity.
+- **Mineral deposits** come in different types and qualities. The lower the quality of a deposit, one or both of these happen:
+  - the deposit is unexploitable unless certain memes are present in the settlement (representing the mechanical, chemical and electrical techniques required to exploit certain kinds of ore), or
+  - it is exploitable, but at a lower yield.
+- **Rarity:** deposit frequency reflects real-world rarity. In the early game, tin is hard to come by, and copper less so.
+- **Transport capabilities depend on memes:** transporting liquids at all requires *pottery* at minimum. *Barrels* and *crates* make resource pickup and delivery more efficient.
+- **Substitution:** certain resources are substitutable. Clothing can be made from any plant or animal fiber resource, and some structures can be built with either wood or stone.
+
 ### Seasons, weather, agriculture and food preservation
 
 - Not all crops are produced in every season, and not every crop will succeed (crop failure).
@@ -398,3 +409,9 @@ These are gaps in the current description, listed so they can be decided later. 
 
 - **Critical mass:** What adoption level of *equality* and *abolitionism* counts as critical mass, and what happens to existing slaves when slavery becomes disallowed?
 - **Unrest:** Can slaves revolt or flee, and do they carry their own memes and language?
+
+### Natural resources
+
+- **Deposit depletion:** Do mineral deposits run out over time?
+- **Discovery:** Are deposits visible from the start, or do they have to be discovered (possibly requiring memes like prospecting)?
+- **Substitution quality:** Do substitutes produce goods of different quality (e.g. wool vs. linen clothing, wood vs. stone buildings)?

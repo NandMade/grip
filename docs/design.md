@@ -79,6 +79,17 @@ A settlement can lose a meme if the meme is held by only a small portion of the 
 
 When you capture a settlement, its memes still have to spread to your other settlements, unless you transfer population through slavery or forced relocation (see Player actions).
 
+#### Meme visibility
+
+How much you know about which memes exist where depends on:
+
+- the memes you've chosen to favor
+- language barriers
+- traffic between settlements
+- army presence
+- communication routes
+- infrastructure such as telephone networks, radio stations and spy networks
+
 #### Meme branches
 
 Broad topics form **branches** of the radial tree. Moving further away from the central node gives more sophisticated options, and a branch can split in different directions.
@@ -238,7 +249,6 @@ Most of these actions come in different flavors depending on government policies
 #### Memes
 
 - **Patronize/subsidize a meme:** allot any resource or collection of resources as an ongoing subsidy for a particular meme in a particular settlement. The meme then spreads significantly faster than normal. This is the lever for encouraging a specific, arbitrary meme to spread from one settlement to another.
-- **Promote / discourage the spread of a meme** (general, or in a specific settlement). *Under review: Daniel isn't certain promoting should be an abstract action at all; it may depend on the type of meme. Favored memes, trade routes, subsidies and buildings already drive spread.*
 - **Suppression policies:** to discourage a specific meme, adopt suppression policies (see Power structures and policies).
 - **Forced relocation:** move population between settlements (carrying their memes). Can be performed at any time, provided you have the right power structure, sufficient obedience and the required meme.
 - **Attract talent:** increases the spread of a meme or meme category from neighboring polities, if borders are open.
@@ -314,6 +324,23 @@ Most of these actions come in different flavors depending on government policies
 
 - The *multiculturalism* meme increases satisfaction and decreases conflict between and within settlements that have a lot of conflicting memes, but it also nerfs your ability to promote or discourage meme spread.
 - So you could essentially become hostage to your own population's preferred memes.
+
+### Espionage
+
+Spies can:
+
+- cause **technological memes** to spread from any distance back to a settlement you designate
+- **steal** highly valuable resources
+- **blackmail** rival leaders (if the rival is a democracy)
+- **assassinate** important people like governors and generals
+- later on, make extremely rare memes (like *nuclear physics*) disappear from a settlement through assassination
+- **encourage dissident memes** and **raise guerrilla units**
+
+Spies also automatically report:
+
+- the locations of armies in their neighborhood
+- the memes present in the settlement they are assigned to
+- the buildings in that settlement
 
 ### Equipping armies
 
@@ -430,8 +457,6 @@ These are gaps in the current description, listed so they can be decided later. 
 ### Meme Tree
 
 - **Radial layout:** Distance from the central node means sophistication within a branch. Which top-level branches exist, and can branches connect or share prerequisites across each other?
-- **Promote/discourage:** Now that subsidies promote and suppression policies discourage specific memes, should the abstract promote/discourage action be removed?
-- **Visibility:** How much does the player know about which memes exist where, including in other civilizations' settlements?
 
 ### Government (Grip)
 
@@ -487,7 +512,6 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Combat
 
-- **Army morale:** Settlement morale was scrapped. Do armies keep morale, or is it scrapped everywhere?
 - **Battle resolution:** Battles happen in rounds. How long is a round? Leaning toward automatic resolution to keep the focus on grand strategy and logistics, with manual battles possibly in a later iteration (not decided).
 - **Continuous map:** How are movement, positioning, facing and terrain represented without hexes?
 - **Attack vs. armor:** What happens when attack is much higher or much lower than armor (fast losses, no damage at all)?
@@ -499,3 +523,9 @@ These are gaps in the current description, listed so they can be decided later. 
 
 - **Critical mass:** What adoption level of *equality* and *abolitionism* counts as critical mass, and what happens to existing slaves when slavery becomes disallowed?
 - **Unrest:** Can slaves revolt or flee, and do they carry their own memes and language?
+
+### Espionage
+
+- **Recruiting spies:** How are spies created and assigned to a settlement, and what memes or buildings do they require?
+- **Counter-espionage:** Can spies be detected, caught or turned?
+- **Governors and generals:** Spies can assassinate governors and generals, but governors are still only a proposed mechanic. Are governors and generals confirmed as characters in the game?

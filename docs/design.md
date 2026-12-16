@@ -329,6 +329,8 @@ Most of these actions come in different flavors depending on government policies
 
 **Generals** and **governors** exist as characters in the game. Spies can assassinate them (see Espionage). (Other politicians are axed for now; they don't add anything.)
 
+The player assigns generals and governors to whatever settlement they want.
+
 #### Generals
 
 - Generals buff their army's morale, defense, attack and **maneuver** (how quickly the army adapts to changing battlefield conditions; essentially, formation-dependent units perform better).
@@ -560,4 +562,4 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Espionage
 
-- **Characters:** What does a settlement's size threshold for producing a governor look like, and how are generals and governors assigned to armies and settlements?
+- **Characters:** What settlement size produces a governor?

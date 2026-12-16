@@ -159,6 +159,7 @@ Most of these actions come in different flavors depending on government policies
 - **Establish supply/trade route:** like moving resources, but happens automatically on a recurring basis. A single route can carry goods in both directions. Unlike the trade routes your people create on their own, a government trade route lets you directly increase government resources (if it makes enough to pay the traders involved) and keep your armies supplied.
 - **Raise one-time tax**
 - **Establish recurring tax**
+- **Liberate slaves:** see Slavery.
 - **Distribute government resources:** transfer government resources to private citizens to reward loyalty or satiate discontent.
 - **Seize private resources:** a less legitimate form of taxation that causes more dissatisfaction.
 
@@ -252,6 +253,20 @@ Equipment is even more consequential than veterancy.
 - Different classes favor different memes and have different levels of satisfaction and loyalty.
 - Your practical available manpower for military recruitment depends on how loyal each class is.
 - Keeping plebeians happy makes them trustworthy soldiers, but earning their loyalty could drain the treasury.
+
+### Slavery
+
+Slavery is a big part of the game, modeled as part of the historical simulation.
+
+- **Legality:** slavery is allowed by default, and only disallowed once the *equality* and *abolitionism* memes reach critical mass in your polity.
+- **Acquisition:** slaves are bought through trade or captured in war. This gives an immediate manpower boost at the cost of additional resource consumption (just like population).
+- **Productivity and satisfaction:** slaves are inherently more discontent and less productive than free members of your population.
+- **Movement:** slaves can be moved around like other resources, even though they count toward your population.
+- **Memes that affect slaves:**
+  - *Jubilee* (a Hebrew religious meme) converts slave resources into members of your population who operate at full productivity.
+  - *Slave protections* (a Hebrew religious meme) makes slaves more content but lowers their productivity.
+- **Effect on your population's satisfaction:** slaves have the largest impact on your population's satisfaction until abolition comes along, at which point that dynamic inverts.
+- **Liberate slaves (player action):** can be done before abolition takes hold. It instantly converts slave resources into regular, more productive members of your population, but causes a massive, immediate hit to satisfaction in the settlement.
 
 ### Infrastructure and waterways
 
@@ -376,3 +391,9 @@ These are gaps in the current description, listed so they can be decided later. 
 - **Formations:** Does a formation have to be chosen by the player, or does a unit use the best formation it has unlocked automatically?
 - **Veterancy:** How many veterancy levels are there, and how does combat experience raise veterancy beyond what training allows?
 - **Weapon memes:** Do weapons always come with a meme (as the sarissa comes with *phalanx*), or can a settlement produce a weapon it lacks the meme to use well?
+
+### Slavery
+
+- **Satisfaction impact:** Before abolition, does holding slaves raise the free population's satisfaction (and lower it after abolition)? The current wording says the dynamic inverts but not which way it starts.
+- **Critical mass:** What adoption level of *equality* and *abolitionism* counts as critical mass, and what happens to existing slaves when slavery becomes disallowed?
+- **Unrest:** Can slaves revolt or flee, and do they carry their own memes and language?

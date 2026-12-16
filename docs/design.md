@@ -343,11 +343,12 @@ For this reason, early-game growth is mostly horizontal.
 The player can steer, and even force, the creation of a settlement:
 
 - **Forced population transfer:** potentially a very large hit to satisfaction, especially if the origin settlement was well supplied (see Forced relocation under Player actions).
-- **Economic incentives to relocate.**
+- **Economic incentives to relocate:** incentives can take the form of any resource.
 - **Organic growth of strategic nodes:**
   - A **permanent fort** can turn into a fortified settlement the longer it's garrisoned, as people make a living serving the soldiers stationed there.
   - **Inns and mount-changing stations** can be added to a road to speed up messengers and trade routes. One of those stations can grow into a settlement as more and more weary travelers use it as a way station.
   - **Resource extraction operations** can attract people looking to serve and supply miners, oil rig workers, etc.
+  - Each turn, a strategic node has a small but non-zero chance of becoming a settlement, reduced by the proximity of existing settlements.
 
 ### Characters
 
@@ -589,6 +590,5 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Founding settlements
 
-- **Thresholds:** How long must a fort be garrisoned, or a way station or extraction site be used, before it becomes a settlement?
-- **Relocation incentives:** What form do economic incentives take (resources paid to settlers, tax breaks), and can they target a specific location?
+- **Relocation incentives:** Can incentives target a specific location, such as a strategic node?
 - **Way stations:** Are inns and mount-changing stations a separate construction action, and which memes do they require?

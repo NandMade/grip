@@ -4,7 +4,9 @@ This document collects Grip's mechanics as they are described. It records design
 
 ## Overview
 
-Grip is a 4X civilization simulator whose mechanics aim to be hyper-realistic. (A candidate title or subtitle is *Grip: Meme Lord*; not decided.) It deliberately bucks the conventions of the genre, primarily those of Sid Meier's *Civilization* franchise and *Humankind*.
+Grip is a 4X civilization simulator whose mechanics aim to be hyper-realistic. It deliberately bucks the conventions of the genre, primarily those of Sid Meier's *Civilization* franchise and *Humankind*.
+
+The game is **turn-based**. One turn is one month.
 
 ## Mechanics
 
@@ -33,6 +35,26 @@ The speed with which memes arise depends in part on how much leisure time the po
 
 **Root meme:** *Tribalism* is the root meme and is automatically present in every starting settlement.
 
+#### How memes spread
+
+- Memes travel between settlements through **trade** (organic or state-run). Later in the game they also spread through **broadcast communication**.
+- Each meme has an **intrinsic spread strength** that depends on its complexity. *General relativity* spreads very slowly compared to *abolitionism*.
+- The intrinsic spread rate is modified by:
+  - the **language barrier** (see below)
+  - **quarantines**
+  - the **amount of trade** going back and forth
+  - **mass media** infrastructure
+  - the presence of **armies** carrying those memes in the neighborhood
+  - **government policies** toward the meme
+  - an **attractiveness factor per class** (usually 1, but certain memes spread more easily within certain classes)
+  - **player actions**
+
+##### Language barrier
+
+- Spread is slower between settlements with different languages, by as much as 50%, depending on how similar the languages are.
+- The barrier goes down with memes like *lingua franca*, *printing press* and *movable type* (representing the one-and-done nature of translating a treatise).
+- If your national language becomes a lingua franca because your civilization dominates a large territory, settlements outside your polity start speaking your language, completely eliminating the language barrier penalty.
+
 #### Meme branches
 
 Broad topics form **branches** of the radial tree. Moving further away from the central node gives more sophisticated options, and a branch can split in different directions.
@@ -57,15 +79,37 @@ This may be the most defining mechanic of the entire game, and it is where the n
 
 Most civilization and grand strategy games treat government as a global parameter that gives a global stat boost or unlocks certain policies, and treat external threats as the main challenge to expansion and survival. In Grip, the biggest challenge is simply **maintaining control over your empire** and getting your populations to do the things you need them to do in order to succeed.
 
+#### Dissidence
+
+**Dissidence** is subversive activity resulting from low satisfaction. When satisfaction is low:
+
+- rebellion is more likely,
+- subversive memes (contrary to government policy) spread, and
+- economic productivity takes a hit.
+
+Settlements don't have morale. **Morale** applies only to armies and army units (see Combat).
+
 #### Internal threats
 
 - Internal factions are always a threat to your rule. Settlements can splinter off and form their own kingdom, empire, republic, or other polity.
+- A **faction** is just another polity.
+- **Splitting** happens when satisfaction is low, legitimacy is low, and the dissatisfied population is large enough for a split to have a plausible chance of success (the new polity would have enough manpower and military equipment to put up a fight).
+
+#### Legitimacy
+
+Legitimacy combines:
+
+- how well government-favored memes align with the population's favored memes, and
+- how effective your rule is: military victories, and a superior economy, health and public safety compared to neighboring polities.
+
+How much neighboring polities' relative prosperity, health and public safety affect your legitimacy depends on communication and trade infrastructure. Early on, only immediate neighbors have an effect.
 - Even in territory that technically "belongs" to you, bandits, dissidents and independent-minded people can gather and form settlements that you may initially know nothing about.
 
 #### Imperfect obedience and information
 
 - Your population (settlements, armies) does not just do whatever you tell it to do.
-- You do not always have perfect, real-time knowledge of what is going on in far-flung or deeply rural regions of your domain.
+- **Non-compliance** can mean ignoring an order completely or fulfilling it only partially, such as marching a shorter distance than ordered, or carrying out an army action less effectively or more slowly.
+- You do not always have perfect, real-time knowledge of what is going on in far-flung or deeply rural regions of your domain. Information travels along trade, supply and communication routes at the speed of the available infrastructure (see Establish communication route).
 
 #### Compliance and dissatisfaction
 
@@ -73,9 +117,22 @@ Political memes and morale determine how compliant a population is with particul
 
 > Example: a population where communist political memes have taken hold and morale is low will comply with almost anything you command, and its dissatisfaction will rise less than the same command issued to a population with republican memes and high morale.
 
+*Note: settlement morale has since been dropped (morale applies only to armies). See Open questions for what replaces it here.*
+
 #### Antagonistic memes
 
 Some memes are antagonistic. Feudalism and other power-structure/political memes are generally antagonistic to one another. A meme like "cottage industry" might reach 95% adoption in a settlement, but memes like "collective ownership" and "private property rights" (and other mutually antagonistic memes) compete with each other for adoption in any given settlement.
+
+#### Power structures and policies
+
+- What other games call government forms are better described as **power structures**: autocratic, oligarchic, monarchic, constitutional monarchic, theocratic, republican and democratic.
+- On top of a power structure, the player selects **policies** (such as a tax policy or a redistributionist policy).
+- The power structure dictates:
+  - the number of memes in a particular category that you can favor,
+  - the likelihood that your actions will be resisted,
+  - satisfaction, and
+  - economic productivity.
+- In general, the more economic activity a set of power structures and policies provides, the less direct control you have over your polity.
 
 #### What limits your actions
 
@@ -109,6 +166,8 @@ Sympathetic settlements (sharing a language, religious memes or political memes)
 - Because resources are local, a settlement can keep growing with no local farming at all, for example by importing food from another part of your domain.
 - This happens automatically as your people find opportunities for enrichment. Your people create their own trade routes, including with other polities if at peace and not blockaded, which increases their wealth and lets you extract more taxes from them.
 - Government routes can be one-way, to subsidize the growth of a settlement.
+- **Transport methods** range from walking with a backpack, to pushing or pulling a hand cart, to driving an animal-powered cart, and on up from there. Each method's prerequisite memes affect the speed and/or volume of goods a given trade route can move in a given amount of time.
+- **Currency is local** too, until the *electronic banking* meme is unlocked.
 - Some resources are perishable.
 
 ### Natural resources
@@ -134,7 +193,7 @@ Sympathetic settlements (sharing a language, religious memes or political memes)
 - There is a whole **food preservation** meme subtree and a whole **agriculture** meme subtree.
 - Soils can become depleted. Various agricultural memes unlock soil remediation techniques and sustainable horticulture methods.
 - **Starvation (kept simple):** people start to starve when a settlement's food runs out. (Rationing and gradual malnutrition are deliberately not modeled.)
-- Once food runs out, deaths rise exponentially until the two-month mark (two in-game turns, if turn-based), by which point pretty much everyone is dead.
+- Once food runs out, deaths rise exponentially until the two-month mark (two turns), by which point pretty much everyone is dead.
 - How people respond to starvation depends on its cause:
   - **Siege:** people can't escape, and unrest wouldn't change anything.
   - **Mismanagement or crop failure:** people start to migrate and may agitate.
@@ -173,6 +232,8 @@ Most of these actions come in different flavors depending on government policies
 
 - **Move polity resources:** transport goods to where they're used (see Resources and logistics).
 - **Establish supply/trade route:** like moving resources, but happens automatically on a recurring basis. A single route can carry goods in both directions. Unlike the trade routes your people create on their own, a government trade route lets you directly increase government resources (if it makes enough to pay the traders involved) and keep your armies supplied.
+- **Establish communication route:** trade and supply routes automatically carry information at the speed of the available infrastructure (or lack of it). When you need information without spending resources on an otherwise empty trade or supply route, or you want more speed, a communication route is the go-to.
+  - A communication route originating from an army or army unit is called a **scouting party**.
 - **Raise one-time tax**
 - **Establish recurring tax**
 - **Liberate slaves:** see Slavery.
@@ -213,6 +274,7 @@ Most of these actions come in different flavors depending on government policies
 #### Elections
 
 - Elections occur periodically, involving multiple parties that represent the different competing political and religious memes present throughout your polity.
+- Even in a democracy or republic, **enfranchisement** can differ: upper class only, upper and middle class, or all three classes.
 - You win elections by adopting the most popular memes as official government policy. This is sometimes bad, because those memes might have bad consequences (e.g. *collective ownership*).
 
 #### Multiculturalism
@@ -240,6 +302,10 @@ The map is continuous rather than divided into hexes.
 - Units have a veterancy level that has a big impact on their offensive and defensive combat performance and on their morale.
 - Green troops are more likely to break and suffer catastrophic losses.
 
+#### Morale
+
+Morale exists only for armies and army units. It is a function of the outcome of past battles, veterancy, confidence in your overall leadership, and the progress of the current battle.
+
 #### Equipment, formations and tactics
 
 Equipment is even more consequential than veterancy.
@@ -265,10 +331,10 @@ Equipment is even more consequential than veterancy.
 
 ### Classes
 
-- Different memes unlock different classes (such as *plebeians*).
+- Classes are the economic strata: **lower class**, **middle class** and **upper class**.
 - Different classes favor different memes and have different levels of satisfaction and loyalty.
 - Your practical available manpower for military recruitment depends on how loyal each class is.
-- Keeping plebeians happy makes them trustworthy soldiers, but earning their loyalty could drain the treasury.
+- Keeping the lower class (e.g. plebeians) happy makes them trustworthy soldiers, but earning their loyalty could drain the treasury.
 
 ### Slavery
 
@@ -298,10 +364,6 @@ Infrastructure types include stone roads, canals, railroads, high-speed rail and
 - Rivers, lakes, inland seas and oceans allow early bulk transportation of goods.
 - Rivers also provide hydro power for mills and electric dams.
 
-### Victory: Meme Lord
-
-The final achievement of the game is **"Meme Lord."**
-
 ### Losing all settlements (exile)
 
 Losing control of all your settlements doesn't end the game. You become an **exiled** prince, king or president, and must appeal to other polities for support in reclaiming or liberating your territory. That's impossible if it isn't in the interest of any of those polities.
@@ -310,7 +372,6 @@ Losing control of all your settlements doesn't end the game. You become an **exi
 
 These follow from the pattern in the mechanics above: nothing in Grip is global or instant. Knowledge, goods, loyalty and information all live in specific places and have to travel, and every order is filtered through what the local population believes. Daniel liked these as proposals; their details are not decided.
 
-- **Information lag:** reports travel at the speed of roads and couriers, so far-off provinces could revolt before you hear about it. Memes like writing, postal systems or the telegraph shrink the delay.
 - **Governors and delegation:** distant settlements can't be micromanaged, so you appoint local administrators with their own loyalty and competence. A strong governor is useful but also the most likely person to lead a splinter state.
 - **Disease and plague:** diseases spread along trade routes like memes. Medicine and sanitation memes form a subtree, and famine weakens resistance.
 - **Migration as a general system:** people move not only from starvation but for prosperity, persecution and war, carrying their language and religious memes with them.
@@ -325,42 +386,34 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### General
 
-- **Time model:** Is the game real-time or turn-based? (Undecided. If turn-based, one turn is one month.)
+- **Victory:** What are the win conditions? (Deferred for now.)
 
 ### Meme Tree
 
-- **Spread:** How do memes travel between settlements (trade, migration, proximity, conquest, something else)? How fast, and can a player speed it up, slow it down, or block it?
 - **Radial layout:** Distance from the central node means sophistication within a branch. Which top-level branches exist, and can branches connect or share prerequisites across each other?
 - **Player agency:** Since players don't pick memes directly, which levers do they have to encourage particular memes (e.g. shaping economic activity, leisure time, resource access)?
 - **Leisure time:** How is a population's leisure time determined, and what does it trade off against?
 - **Loss:** Can a settlement lose or forget a meme (e.g. through depopulation or destruction)?
 - **Capture:** When a settlement is captured, does its knowledge become available to the conqueror's other settlements immediately, or does it still need to spread from there?
-- **Dissidence:** What is dissidence, what are its effects, and how do political and religious alignment combine when a population holds conflicting memes? Is it the same thing as the dissatisfaction described under Government?
 - **Visibility:** How much does the player know about which memes exist where, including in other civilizations' settlements?
 
 ### Government (Grip)
 
 - **Adoption:** Memes have an adoption percentage per settlement. How does adoption grow or shrink, and how do antagonistic memes compete (zero-sum share, suppression, something else)?
-- **Splintering:** What triggers a settlement or faction to break away, and can the player see it coming or win it back?
-- **Factions:** What is an internal faction (a settlement, a meme group, a class, a leader)? Can factions span multiple settlements?
-- **Information:** How does the player learn what's happening in remote regions (reports, delays, agents, roads)? How stale or wrong can that information be?
+- **Splintering:** Can the player see a split coming, and can a split-off polity be won back other than by conquest?
+- **Compliance factor:** The compliance example uses settlement morale, which has been dropped. Does satisfaction take its place there?
 - **Hidden settlements:** How are bandit and dissident settlements discovered, and what can the player do about them once found?
-- **Compliance in practice:** When a population doesn't comply, what happens? Is an order ignored, done partially, delayed, or met with unrest?
-- **Morale vs. satisfaction:** How do morale and satisfaction differ, and what raises or lowers each?
-- **Government forms:** Which forms of government exist, and how does the officially adopted one interact with the population's political memes?
-- **Armies:** Armies carry their own political and religious memes. Do they also have morale and loyalty separate from their home settlements, and how do their memes change over time?
+- **Armies:** Armies carry their own political and religious memes and have morale. Do they also have loyalty separate from their home settlements, and how do their memes change over time?
 
 ### Resources and logistics
 
-- **Transport:** How do goods physically move (caravans, ships, carts)? Can they be intercepted, raided or lost?
+- **Transport risk:** Can goods in transit be intercepted, raided or lost?
 - **Perishability:** Which resources perish, and how fast?
 - **Private vs. government resources:** How are the two pools tracked, and where do government resources physically sit?
-- **Currency:** How does currency arise, and is it also local?
 
 ### Player actions
 
 - **Promote/discourage memes:** What does promoting or discouraging a meme cost, and does it work through a mechanism (e.g. officials, temples, schools)?
-- **Orders and compliance:** Can armies refuse or partially carry out orders, as settlements can under Government (Grip)?
 - **Attract talent:** What counts as "open borders", and is it a diplomatic agreement or a policy?
 - **Force vs. volunteers:** How does the game pick between taxed, forced and volunteer labor? Is it a per-project choice?
 
@@ -374,7 +427,7 @@ These are gaps in the current description, listed so they can be decided later. 
 ### Control
 
 - **Language memes:** How do multiple languages coexist in one settlement?
-- **Leadership competence:** How quickly does competence change after a victory, defeat or economic shift?
+- **Leadership competence:** How quickly does competence change after a victory, defeat or economic shift? Is competence (under Control) the same thing as the "effectiveness of rule" part of legitimacy?
 - **Client states:** What do client states owe you (tribute, troops, meme alignment), and how can the relationship end?
 - **Intimidation:** Is submission through military size automatic, a diplomatic action, or a choice made by the other polity's simulation?
 - **Hostages:** Who are hostages (rulers' family, notables), what happens if the foe breaks compliance, and do hostages carry memes?
@@ -388,17 +441,15 @@ These are gaps in the current description, listed so they can be decided later. 
 - **Elections:** How often are elections held, how is popularity of a meme measured (adoption share, population-weighted), and how do you regain office after becoming a minority leader?
 - **Exile:** What can an exiled leader still do besides appealing to other polities, and what do those polities get in return for helping?
 
-### Infrastructure, waterways and victory
+### Infrastructure and waterways
 
 - **Infrastructure:** What does each infrastructure type do differently (speed, capacity, cost, terrain)? Do waterways need memes (boats, ships) to use?
-- **Meme Lord:** What earns the "Meme Lord" achievement, and is it the only win condition?
-- **Title:** *Grip*, *Meme Lord*, or *Grip: Meme Lord*?
 
 ### Equipping armies and classes
 
 - **Equipment quality:** How is equipment quality modeled (tiers, per-item stats), and how does it affect combat?
 - **Private stocks:** How are privately held arms tracked, and can the state seize or buy them?
-- **Classes:** Which classes exist, which memes unlock them, and can one person or settlement belong to several?
+- **Classes:** Can a settlement contain all three classes at once, and what moves people between classes?
 - **Loyalty and manpower:** How does a class's loyalty translate into available recruits, and what happens if you recruit from a disloyal class?
 
 ### Combat

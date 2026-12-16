@@ -386,13 +386,13 @@ These are gaps in the current description, listed so they can be decided later. 
 - **Moving the administration:** What does moving it cost, how long does it take, and what happens to regions it moves away from?
 - **Disabled actions:** Which player actions does each democratic or free-market policy disable?
 - **Elections:** How often are elections held, how is popularity of a meme measured (adoption share, population-weighted), and how do you regain office after becoming a minority leader?
+- **Exile:** What can an exiled leader still do besides appealing to other polities, and what do those polities get in return for helping?
 
 ### Infrastructure, waterways and victory
 
 - **Infrastructure:** What does each infrastructure type do differently (speed, capacity, cost, terrain)? Do waterways need memes (boats, ships) to use?
 - **Meme Lord:** What earns the "Meme Lord" achievement, and is it the only win condition?
 - **Title:** *Grip*, *Meme Lord*, or *Grip: Meme Lord*?
-- **Exile:** What can an exiled leader still do besides appealing to other polities, and what do those polities get in return for helping?
 
 ### Equipping armies and classes
 

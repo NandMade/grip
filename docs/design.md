@@ -325,6 +325,10 @@ Most of these actions come in different flavors depending on government policies
 - The *multiculturalism* meme increases satisfaction and decreases conflict between and within settlements that have a lot of conflicting memes, but it also nerfs your ability to promote or discourage meme spread.
 - So you could essentially become hostage to your own population's preferred memes.
 
+### Characters
+
+**Generals** and **governors** (and politicians in general) exist as characters in the game. Spies can assassinate them (see Espionage).
+
 ### Espionage
 
 Spies can:
@@ -443,7 +447,7 @@ Losing control of all your settlements doesn't end the game. You become an **exi
 
 These follow from the pattern in the mechanics above: nothing in Grip is global or instant. Knowledge, goods, loyalty and information all live in specific places and have to travel, and every order is filtered through what the local population believes. Daniel liked these as proposals; their details are not decided.
 
-- **Governors and delegation:** distant settlements can't be micromanaged, so you appoint local administrators with their own loyalty and competence. A strong governor is useful but also the most likely person to lead a splinter state.
+- **Governors and delegation** (governors are confirmed as characters; these details are still proposals): distant settlements can't be micromanaged, so you appoint local administrators with their own loyalty and competence. A strong governor is useful but also the most likely person to lead a splinter state.
 - **Disease and plague:** diseases spread along trade routes like memes. Medicine and sanitation memes form a subtree, and famine weakens resistance.
 - **Migration as a general system:** people move not only from starvation but for prosperity, persecution and war, carrying their language and religious memes with them.
 - **Succession crises:** the death of a ruler is a natural moment of weakness when factions test your grip.
@@ -528,4 +532,4 @@ These are gaps in the current description, listed so they can be decided later. 
 
 - **Recruiting spies:** How are spies created and assigned to a settlement, and what memes or buildings do they require?
 - **Counter-espionage:** Can spies be detected, caught or turned?
-- **Governors and generals:** Spies can assassinate governors and generals, but governors are still only a proposed mechanic. Are governors and generals confirmed as characters in the game?
+- **Characters:** What do generals, governors and other politicians do, and what attributes do they have?

@@ -31,7 +31,8 @@ Memes do not arrive through a simple choice by the player. Whether a meme arises
 - other existing memes (some memes are prerequisites for others)
 - the sorts of economic and cultural activity in the settlement
 
-The speed with which memes arise depends in part on how much leisure time the population has.
+- **Leisure time** determines the rate at which *philosophical* and *basic research* memes arise (not all types of memes). Leisure time is a byproduct of productivity: a settlement with a comfortable resource surplus implicitly supplies leisure time to some segment of its population.
+- **Other memes** arise based on the kinds of economic, military and other activity in your polity, and the kinds of actions you take as leader. For example, aggressive military campaigns increase the generation rate of military memes.
 
 **Root meme:** *Tribalism* is the root meme and is automatically present in every starting settlement.
 
@@ -49,11 +50,34 @@ The speed with which memes arise depends in part on how much leisure time the po
   - an **attractiveness factor per class** (usually 1, but certain memes spread more easily within certain classes)
   - **player actions**
 
+- **Within a settlement**, adoption changes the same way memes spread between settlements, but without the lag and bottlenecks of infrastructure or language barriers.
+- **Favored memes:** memes the government favors spread more strongly, as people who want to be part of the ruling class adopt them.
+- **Buildings that spread memes:**
+  - **Public schools** are one of the most powerful ways to indoctrinate your population toward government-favored memes. **Public universities** do so to a lesser extent. **Academies** are an early form of university.
+  - A **Public Forum** increases the rate at which existing antagonistic memes shift percentages within a settlement, and the rate at which existing non-antagonistic memes are adopted within it.
+  - **Print and broadcast media** facilities also affect meme spread.
+
 ##### Language barrier
 
 - Spread is slower between settlements with different languages, by as much as 50%, depending on how similar the languages are.
 - The barrier goes down with memes like *lingua franca*, *printing press* and *movable type* (representing the one-and-done nature of translating a treatise).
 - If your national language becomes a lingua franca because your civilization dominates a large territory, settlements outside your polity start speaking your language, completely eliminating the language barrier penalty.
+
+#### Adoption and antagonistic memes
+
+- Antagonistic memes are represented as the percentage of each class (and of the total population) of a settlement or army that holds each one.
+- Each meme's share of the pie changes based on intrinsic spread, class affinity, buildings that encourage the exchange of ideas (like a Forum), government policies and favored memes.
+
+#### Meme loss
+
+A settlement can lose a meme if the meme is held by only a small portion of the population and either:
+
+- a depopulation event happens, or
+- an antagonistic meme finally squelches it.
+
+#### Capturing knowledge
+
+When you capture a settlement, its memes still have to spread to your other settlements, unless you transfer population through slavery or forced relocation (see Player actions).
 
 #### Meme branches
 
@@ -189,6 +213,11 @@ Sympathetic settlements (sharing a language, religious memes or political memes)
 
 ### Seasons, weather, agriculture and food preservation
 
+- **Weather model (kept simple):**
+  - The further from the equator, the more extreme the temperature swings across the year.
+  - Nearby bodies of water reduce seasonal fluctuation.
+  - On top of that, temperature follows a pseudo-random walk, with limits on how far it can move in a month (it can't swing from +80 to -10 in a single month).
+- **Crop failure** can be caused by late frost in the spring, less often by early frost in the fall, and by pests and diseases.
 - Not all crops are produced in every season, and not every crop will succeed (crop failure).
 - At temperate latitudes, a polity has to produce a surplus of non-perishable or preserved foods to make it to the next harvest.
 - There is a whole **food preservation** meme subtree and a whole **agriculture** meme subtree.
@@ -207,12 +236,9 @@ Most of these actions come in different flavors depending on government policies
 
 #### Memes
 
-- **Promote the spread of a meme**
-  - General spread
-  - Spread to a specific settlement
-- **Discourage the spread of a meme**
-  - General discouragement
-  - Discouragement in a specific settlement
+- **Patronize/subsidize a meme:** allot any resource or collection of resources as an ongoing subsidy for a particular meme in a particular settlement. The meme then spreads significantly faster than normal. This is the lever for encouraging a specific, arbitrary meme to spread from one settlement to another.
+- **Promote / discourage the spread of a meme** (general, or in a specific settlement). *Under review: Daniel isn't certain promoting should be an abstract action at all; it may depend on the type of meme. Favored memes, trade routes, subsidies and buildings already drive spread.*
+- **Forced relocation:** move population between settlements (carrying their memes). Can be performed at any time, provided you have the right power structure, sufficient obedience and the required meme.
 - **Attract talent:** increases the spread of a meme or meme category from neighboring polities, if borders are open.
 
 #### Construction
@@ -275,8 +301,12 @@ Most of these actions come in different flavors depending on government policies
 #### Elections
 
 - Elections occur periodically, involving multiple parties that represent the different competing political and religious memes present throughout your polity.
+- **Election frequency** can be adjusted. More frequent elections raise satisfaction but force you to defend your seat more often.
 - Even in a democracy or republic, **enfranchisement** can differ: upper class only, upper and middle class, or all three classes.
 - You win elections by adopting the most popular memes as official government policy. This is sometimes bad, because those memes might have bad consequences (e.g. *collective ownership*).
+
+- **Regaining office:** you get back into office when the majority party becomes unpopular. That can happen without you doing anything, as memes spread to align more with your party's platform, or because you sabotage the current administration.
+  - Voters blame the party in power for everything, even what it isn't responsible for. So a minority leader's job is to sabotage the administration as much as possible, without causing so much damage that the country is ruined by the time they regain power.
 
 #### Multiculturalism
 
@@ -365,6 +395,17 @@ Infrastructure types include stone roads, canals, railroads, high-speed rail and
 - Rivers, lakes, inland seas and oceans allow early bulk transportation of goods.
 - Rivers also provide hydro power for mills and electric dams.
 
+### Victory conditions
+
+Victory is defined by the proportion of the world's population, wealth and military force your polity represents:
+
+| Goal | Share | Game length |
+| --- | --- | --- |
+| Hegemon | 20% | Shorter game |
+| World power / superpower | 40% | Longer game |
+| Global Empire | 60% | Really long game |
+| World domination | 100% | A real challenge |
+
 ### Losing all settlements (exile)
 
 Losing control of all your settlements doesn't end the game. You become an **exiled** prince, king or president, and must appeal to other polities for support in reclaiming or liberating your territory. That's impossible if it isn't in the interest of any of those polities.
@@ -378,7 +419,6 @@ These follow from the pattern in the mechanics above: nothing in Grip is global 
 - **Migration as a general system:** people move not only from starvation but for prosperity, persecution and war, carrying their language and religious memes with them.
 - **Succession crises:** the death of a ruler is a natural moment of weakness when factions test your grip.
 - **Military loyalty:** warbands want loot, and levies and armies need pay. An unpaid or victorious army far from home could back its general over you.
-- **Meme conflict and loss:** antagonistic memes imply a meme can die out locally, and knowledge could be lost when a settlement is sacked or depopulated.
 - **Taxation as logistics:** wealth is local and has to be moved, so collecting tax is itself a logistics job, and heavy extraction costs satisfaction.
 
 ## Open questions
@@ -387,20 +427,16 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### General
 
-- **Victory:** What are the win conditions? (Deferred for now.)
+- **Victory tier name:** Is the 40% tier called "world power" or "superpower"?
 
 ### Meme Tree
 
 - **Radial layout:** Distance from the central node means sophistication within a branch. Which top-level branches exist, and can branches connect or share prerequisites across each other?
-- **Player agency:** Since players don't pick memes directly, which levers do they have to encourage particular memes (e.g. shaping economic activity, leisure time, resource access)?
-- **Leisure time:** How is a population's leisure time determined, and what does it trade off against?
-- **Loss:** Can a settlement lose or forget a meme (e.g. through depopulation or destruction)?
-- **Capture:** When a settlement is captured, does its knowledge become available to the conqueror's other settlements immediately, or does it still need to spread from there?
+- **Promote/discourage:** Should a general promote/discourage action exist at all, or only subsidies, favored memes and buildings? Is there an equivalent lever to *discourage* a specific meme?
 - **Visibility:** How much does the player know about which memes exist where, including in other civilizations' settlements?
 
 ### Government (Grip)
 
-- **Adoption:** Memes have an adoption percentage per settlement. How does adoption grow or shrink, and how do antagonistic memes compete (zero-sum share, suppression, something else)?
 - **Splintering:** Can the player see a split coming, and can a split-off polity be won back other than by conquest?
 - **Hidden settlements:** How are bandit and dissident settlements discovered, and what can the player do about them once found?
 - **Armies:** Armies carry their own political and religious memes and have morale. Do they also have loyalty separate from their home settlements, and how do their memes change over time?
@@ -413,13 +449,12 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Player actions
 
-- **Promote/discourage memes:** What does promoting or discouraging a meme cost, and does it work through a mechanism (e.g. officials, temples, schools)?
 - **Attract talent:** What counts as "open borders", and is it a diplomatic agreement or a policy?
 - **Force vs. volunteers:** How does the game pick between taxed, forced and volunteer labor? Is it a per-project choice?
 
 ### Seasons, weather, agriculture and food preservation
 
-- **Weather:** How is weather modeled (per region, per season, random events, climate trends)? How directly does it drive crop failure?
+- **Precipitation:** Does the weather model include rainfall or drought, or only temperature?
 - **Latitude:** How do seasons and growing periods differ outside temperate latitudes (tropical, arid, polar)?
 - **Storage:** Do preserved foods still decay slowly, and do they need storage buildings or other infrastructure?
 - **Soil depletion:** How fast does soil deplete, and is depletion visible to the player?
@@ -438,7 +473,7 @@ These are gaps in the current description, listed so they can be decided later. 
 
 - **Moving the administration:** What does moving it cost, how long does it take, and what happens to regions it moves away from?
 - **Disabled actions:** Which player actions does each democratic or free-market policy disable?
-- **Elections:** How often are elections held, how is popularity of a meme measured (adoption share, population-weighted), and how do you regain office after becoming a minority leader?
+- **Sabotage:** What concrete actions does a minority leader have to sabotage the administration?
 - **Exile:** What can an exiled leader still do besides appealing to other polities, and what do those polities get in return for helping?
 
 ### Infrastructure and waterways
@@ -454,6 +489,7 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Combat
 
+- **Army morale:** Settlement morale was scrapped. Do armies keep morale, or is it scrapped everywhere?
 - **Battle resolution:** Battles happen in rounds. How long is a round? Leaning toward automatic resolution to keep the focus on grand strategy and logistics, with manual battles possibly in a later iteration (not decided).
 - **Continuous map:** How are movement, positioning, facing and terrain represented without hexes?
 - **Attack vs. armor:** What happens when attack is much higher or much lower than armor (fast losses, no damage at all)?

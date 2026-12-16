@@ -44,6 +44,7 @@ Broad topics form **branches** of the radial tree. Moving further away from the 
 - Languages are just another meme, but one that exists from the very beginning of the game and belongs to each polity.
 - Language memes spread like any other meme, reflecting trade and interactions between neighboring settlements.
 - Like other memes, a language can be encouraged or discouraged, except that your culture's native language can't be discouraged.
+- Languages don't split or diverge into new languages (at least in the first iteration of the design).
 
 #### Political and religious memes
 
@@ -90,6 +91,7 @@ Grip is all about maintaining control over an increasingly unwieldy empire. Outr
 - **Client states:** acquired by offering protection, or some other incentive, such as the spread of valuable memes or valuable resources.
 - **Defection:** settlements with similar political and religious memes and similar languages resonate. Sympathetic settlements might simply defect to your polity if your leadership is competent, or away from it if your leadership is incompetent.
   - **Leadership competence** comes from military victories (successful defense or offense), economic prosperity and population satisfaction.
+  - Competence is judged for the polity as a whole. The bigger the contrast in competence between the polities of neighboring settlements, the more likely one of those settlements is to defect.
 - **Hostages:** you can take hostages from a defeated foe to encourage compliance without having to babysit them militarily.
 
 #### Visibility through sympathy
@@ -235,8 +237,8 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Control
 
-- **Language memes:** Can languages diverge into new languages over time, and how do multiple languages coexist in one settlement?
-- **Leadership competence:** Is competence measured for the polity as a whole or per region, and how quickly does it change after a victory or defeat?
+- **Language memes:** How do multiple languages coexist in one settlement?
+- **Leadership competence:** How quickly does competence change after a victory, defeat or economic shift?
 - **Client states:** What do client states owe you (tribute, troops, meme alignment), and how can the relationship end?
 - **Intimidation:** Is submission through military size automatic, a diplomatic action, or a choice made by the other polity's simulation?
 - **Hostages:** Who are hostages (rulers' family, notables), what happens if the foe breaks compliance, and do hostages carry memes?

@@ -89,7 +89,7 @@ Your officially adopted form of government, plus the distribution of memes acros
 - There is a whole **food preservation** meme subtree and a whole **agriculture** meme subtree.
 - Soils can become depleted. Various agricultural memes unlock soil remediation techniques and sustainable horticulture methods.
 - **Starvation (kept simple):** people start to starve when a settlement's food runs out. (Rationing and gradual malnutrition are deliberately not modeled.)
-- People die rapidly after food runs out. If the game is turn-based, pretty much everyone should be dead after two months (two game turns).
+- Once food runs out, deaths rise exponentially until the two-month mark (two in-game turns, if turn-based), by which point pretty much everyone is dead.
 - How people respond to starvation depends on its cause:
   - **Siege:** people can't escape, and unrest wouldn't change anything.
   - **Mismanagement or crop failure:** people start to migrate and may agitate.

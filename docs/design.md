@@ -118,9 +118,13 @@ Sympathetic settlements (sharing a language, religious memes or political memes)
 - **Mineral deposits** come in different types and qualities. The lower the quality of a deposit, one or both of these happen:
   - the deposit is unexploitable unless certain memes are present in the settlement (representing the mechanical, chemical and electrical techniques required to exploit certain kinds of ore), or
   - it is exploitable, but at a lower yield.
+- **Size and depletion:** deposits come in different sizes and deplete more or less slowly.
+- **Discovery:** deposits have to be discovered first. *Prospecting* memes unlock the ability to locate certain kinds of deposits.
 - **Rarity:** deposit frequency reflects real-world rarity. In the early game, tin is hard to come by, and copper less so.
 - **Transport capabilities depend on memes:** transporting liquids at all requires *pottery* at minimum. *Barrels* and *crates* make resource pickup and delivery more efficient.
 - **Substitution:** certain resources are substitutable. Clothing can be made from any plant or animal fiber resource, and some structures can be built with either wood or stone.
+  - Substitutes differ in quality, and may differ in other ways too. For example, cotton and linen clothing are more of a luxury, whereas wool clothing is more insulating.
+  - Armies can suffer terrible attrition if they aren't properly equipped for the weather or climate.
 
 ### Seasons, weather, agriculture and food preservation
 
@@ -412,6 +416,5 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Natural resources
 
-- **Deposit depletion:** Do mineral deposits run out over time?
-- **Discovery:** Are deposits visible from the start, or do they have to be discovered (possibly requiring memes like prospecting)?
-- **Substitution quality:** Do substitutes produce goods of different quality (e.g. wool vs. linen clothing, wood vs. stone buildings)?
+- **Wood vs. stone:** How do wood and stone structures differ (durability, cost, fire, defense)?
+- **Climate attrition:** How does the game decide whether an army is properly equipped for the weather or climate?

@@ -39,6 +39,12 @@ Broad topics form **branches** of the radial tree. Moving further away from the 
 
 > Example: the *military engineering* branch is an extremely broad topic. Further from the central node it allows more sophisticated siege equipment, fortifications and logistics options, and it branches in different directions (e.g. sapping vs. siege engines vs. infrastructure).
 
+#### Language memes
+
+- Languages are just another meme, but one that exists from the very beginning of the game and belongs to each polity.
+- Language memes spread like any other meme, reflecting trade and interactions between neighboring settlements.
+- Like other memes, a language can be encouraged or discouraged, except that your culture's native language can't be discouraged.
+
 #### Political and religious memes
 
 - Some memes represent **political ideals**. Having a government that is in alignment with your population's political ideals decreases dissidence.
@@ -83,6 +89,7 @@ Grip is all about maintaining control over an increasingly unwieldy empire. Outr
 - **Intimidation:** a neighboring polity might be cowed into submission simply because you have a vastly larger military.
 - **Client states:** acquired by offering protection, or some other incentive, such as the spread of valuable memes or valuable resources.
 - **Defection:** settlements with similar political and religious memes and similar languages resonate. Sympathetic settlements might simply defect to your polity if your leadership is competent, or away from it if your leadership is incompetent.
+  - **Leadership competence** comes from military victories (successful defense or offense), economic prosperity and population satisfaction.
 - **Hostages:** you can take hostages from a defeated foe to encourage compliance without having to babysit them militarily.
 
 #### Visibility through sympathy
@@ -228,8 +235,8 @@ These are gaps in the current description, listed so they can be decided later. 
 
 ### Control
 
-- **Languages:** How are languages modeled? Are they memes, and do they spread and diverge like memes?
-- **Leadership competence:** What makes your leadership competent or incompetent, and who are the leaders (the player, characters, officials)?
+- **Language memes:** Can languages diverge into new languages over time, and how do multiple languages coexist in one settlement?
+- **Leadership competence:** Is competence measured for the polity as a whole or per region, and how quickly does it change after a victory or defeat?
 - **Client states:** What do client states owe you (tribute, troops, meme alignment), and how can the relationship end?
 - **Intimidation:** Is submission through military size automatic, a diplomatic action, or a choice made by the other polity's simulation?
 - **Hostages:** Who are hostages (rulers' family, notables), what happens if the foe breaks compliance, and do hostages carry memes?
